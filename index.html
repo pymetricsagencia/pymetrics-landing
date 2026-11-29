@@ -81,6 +81,13 @@ details[open] .pm-chev{transform:rotate(180deg)}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
+<!-- Meta Pixel (Lenrik / pymetrics) -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1876415587034175');
+fbq('track','PageView');
+</script>
+<noscript><img height="1" width="1" style="display:none" alt="" src="https://www.facebook.com/tr?id=1876415587034175&ev=PageView&noscript=1"/></noscript>
 </head>
 <body>
 
@@ -517,6 +524,11 @@ document.addEventListener('click',function(e){
   if(!a)return;
   var p=new URLSearchParams(location.search);
   window.va('event',{name:'contacto',data:{canal:a.dataset.cta,lugar:a.dataset.lugar,origen:p.get('utm_source')||'directo'}});
+  // Píxel de Meta: un toque a WhatsApp es un contacto (y en los botones de diagnóstico, un Lead).
+  if(window.fbq&&a.dataset.cta==='whatsapp'){
+    fbq('track','Contact',{content_name:a.dataset.lugar});
+    if(a.dataset.lugar!=='fundador')fbq('track','Lead',{content_name:'diagnostico_'+a.dataset.lugar});
+  }
 });
 </script>
 </body>
