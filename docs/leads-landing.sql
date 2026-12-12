@@ -1,6 +1,5 @@
 -- Base de registros del formulario de /diagnostico (Supabase pymetrics-v3-prod).
--- PENDIENTE: se aplica solo con el OK de Lenrik. Hasta entonces el formulario
--- muestra un error y ofrece WhatsApp.
+-- Aplicado el 12/12/2026 con OK de Lenrik (migración marketing_leads_landing).
 create schema if not exists marketing;
 revoke all on schema marketing from public, anon, authenticated;
 
