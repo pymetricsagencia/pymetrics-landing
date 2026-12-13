@@ -3,14 +3,14 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pymetrics · ¿Sabés si tu local está ganando plata?</title>
-<meta name="description" content="Para dueños de cafeterías, bares y restós con local abierto. Una charla de 15 minutos, gratis, para ver qué no estás viendo en tus números.">
+<title>Pymetrics · Vendés todos los días. ¿Sabés cuánto te queda?</title>
+<meta name="description" content="Para dueños de cafeterías, bares y restós. En la primera consulta, gratis, te digo cuánto tenés que vender para no perder plata.">
 <meta name="robots" content="noindex">
 <meta name="theme-color" content="#111827">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='0' y='26' width='7' height='14' rx='1.5' fill='%23111827' opacity='.4'/%3E%3Crect x='10' y='20' width='7' height='20' rx='1.5' fill='%23111827' opacity='.6'/%3E%3Crect x='20' y='12' width='7' height='28' rx='1.5' fill='%23111827' opacity='.8'/%3E%3Crect x='30' y='4' width='7' height='36' rx='1.5' fill='%23111827'/%3E%3Cline x1='2' y1='36' x2='36' y2='5' stroke='%23F2B541' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 <meta property="og:type" content="website">
-<meta property="og:title" content="¿Sabés si tu local está ganando plata?">
-<meta property="og:description" content="Una charla de 15 minutos, gratis, con Lenrik Guerrero de Pymetrics.">
+<meta property="og:title" content="Vendés todos los días. ¿Sabés cuánto te queda?">
+<meta property="og:description" content="Primera consulta gratis con Lenrik Guerrero: te digo cuánto tenés que vender para no perder plata.">
 <meta property="og:url" content="https://pymetricsagencia.com/diagnostico">
 <meta property="og:image" content="https://pymetricsagencia.com/assets/og-image.png">
 <meta property="og:locale" content="es_AR">
@@ -66,6 +66,54 @@ footer{padding:28px 0 120px;font-size:13px;color:#8B95A7;text-align:center}
 .barra{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,248,250,.96);border-top:1px solid #E4E7EC;z-index:10}
 .barra .btn{max-width:680px;margin:0 auto}
 @media (min-width:760px){.barra{display:none}footer{padding-bottom:40px}}
+
+.riesgo{margin:12px 0 0;text-align:center;font-size:14px;font-weight:600;color:#646D7E}
+.dark .riesgo{color:#B6BFCC}
+.hero-foto{display:grid;grid-template-columns:1fr 112px;gap:16px;align-items:end;margin-top:22px}
+.hero-foto img{display:block;width:112px;height:auto;border-radius:12px}
+.hero-foto p{margin:0;font-size:14.5px;line-height:1.5;color:#566072}
+.costo{background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:22px 20px;font-size:16px;line-height:1.55;color:#566072}
+.costo p{margin:0 0 12px}.costo p:last-child{margin:0}
+.stack{list-style:none;margin:18px 0 0;padding:0;display:grid;gap:10px}
+.stack li{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:14px 16px;font-size:15.5px;line-height:1.45;color:#566072}
+.stack b{display:block;color:#111827}
+.stack .val{flex-shrink:0;font-size:13px;font-weight:700;color:#646D7E;white-space:nowrap;text-align:right}
+.stack .val s{display:block}
+.bonos-tit{margin:30px 0 4px;font-size:17px;font-weight:800}
+.bonos-sub{margin:0;font-size:14.5px;line-height:1.5;color:#566072}
+.bonos-sub strong{color:#111827}
+.stack.bono li{border-left:4px solid #F2B541}
+.total{margin-top:22px;background:#111827;color:#FFFFFF;border-radius:14px;padding:22px 20px}
+.total .fila{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#B6BFCC;padding:6px 0}
+.total .fila s{color:#B6BFCC}
+.total .precio-final{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-top:1px solid rgba(255,255,255,.15);margin-top:8px;padding-top:14px}
+.total .precio-final span{font-size:15px;color:#FFFFFF;font-weight:700}
+.total .precio-final strong{font-size:20px;line-height:1.25;color:#F2B541;text-align:right}
+.total .nota-p{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:#B6BFCC}
+.vos{list-style:none;margin:0;padding:0;display:grid;gap:12px;counter-reset:v}
+.vos li{display:flex;gap:14px;align-items:flex-start;font-size:16px;line-height:1.5}
+.vos span{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:#F2B541;color:#111827;font-size:14px;font-weight:800}
+.vos b{color:#FFFFFF}
+.linea{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #D6DAE1;display:grid;gap:18px}
+.linea li{position:relative;font-size:15.5px;line-height:1.5;color:#566072}
+.linea li:before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:#F2B541}
+.linea b{display:block;color:#111827;font-size:16px}
+.garantias{display:grid;gap:12px}
+.garantia{background:#FFFFFF;border:2px solid #F2B541;border-radius:14px;padding:16px 18px;font-size:15.5px;line-height:1.5;color:#566072}
+.garantia b{display:block;color:#111827;font-size:16.5px;margin-bottom:2px}
+.contador{margin:22px 0 0;padding:16px 18px;border-left:4px solid #F2B541;background:#FFFFFF;border-radius:10px;font-size:17px;line-height:1.5;font-weight:700;color:#111827}
+.quien{display:grid;gap:12px}
+.quien div{border-radius:12px;padding:16px 18px;font-size:15.5px;line-height:1.5}
+.quien .si{background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);color:#566072}
+.quien .no{background:#EEF0F3;color:#566072}
+.quien b{display:block;color:#111827;margin-bottom:4px}
+details{background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-size:16px;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";font-weight:800;color:#946200}
+details[open] summary:after{content:"–"}
+details p{margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#566072}
+.cupo{margin:18px 0 0;padding:12px 14px;border-radius:10px;background:rgba(242,181,65,.14);color:#FFFFFF;font-size:14.5px;line-height:1.5;text-align:center}
 </style>
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
@@ -86,76 +134,182 @@ fbq('track','PageView');
   </div>
 </header>
 
-<!-- 1 · DOLOR -->
+<!-- 1 · PRIMERA PANTALLA -->
 <section style="padding-top:40px">
   <div class="wrap">
-    <div class="eyebrow">Para dueños de cafeterías, bares y restós con local abierto</div>
-    <h1>Vendés todos los días. ¿Sabés si estás ganando plata?</h1>
-    <p class="lead">No cuánto vendiste: cuánto te queda. La mayoría de los dueños se entera a los 40 días, cuando ya no hay nada que corregir.</p>
-
+    <div class="eyebrow">Para dueños de cafeterías, bares y restós</div>
+    <h1>Vendés todos los días. ¿Sabés cuánto te queda?</h1>
+    <p class="lead">Conciliamos tus bancos, cajas y billeteras al centavo, te damos tu costo de mercadería cada semana y tu resultado antes del día 10. Sin sumar un empleado y sin darnos tus claves.</p>
     <div style="margin-top:26px">
-      <a class="btn btn-wa" data-cta="whatsapp" data-lugar="hero" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20tengo%20un%20local%20gastron%C3%B3mico%20y%20quiero%20saber%20cu%C3%A1nto%20gano%20de%20verdad">Estoy interesado
-        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn btn-wa" data-cta="whatsapp" data-lugar="hero" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20mi%20diagn%C3%B3stico%20gratis%3A%20saber%20cu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%20plata">Estoy interesado <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="riesgo">Primera consulta gratis: te digo cuánto tenés que vender para no perder plata.</p>
       <a class="link-sec" href="#te-llamo">Prefiero que me llamen</a>
     </div>
-
-    <!-- PRECIO: completar con el valor que pase Lenrik -->
-    <div class="precio" id="precio"><strong>Precio de referencia:</strong> desde la mitad del sueldo de un camarero por mes, con factura. La charla de 15 minutos es gratis y sin compromiso.</div>
+    <div class="hero-foto">
+      <div>
+        <div class="precio" id="precio" style="margin-top:0"><strong>Precio:</strong> la mitad del sueldo de un camarero por mes, por local, con factura.</div>
+        <p style="margin-top:10px">Lo hacés con Lenrik Guerrero: más de 10 años ordenando los números de negocios gastronómicos.</p>
+      </div>
+      <img src="/assets/lenrik-foto.jpeg" alt="Lenrik Guerrero, fundador de Pymetrics" width="768" height="1364">
+    </div>
   </div>
 </section>
 
-<!-- 2 · SITUACIÓN -->
+<!-- 2 · DOLOR -->
 <section class="dark">
   <div class="wrap">
     <h2 style="color:#FFFFFF">Si te pasa alguna de estas, no es culpa tuya.</h2>
     <p style="margin:0 0 22px;font-size:16px;line-height:1.55">Nadie te enseñó a leer los números de tu negocio, y vos estás para atender el local.</p>
     <ul class="dolores">
       <li><b>Cerrás el mes a ciegas</b>«Recién a los 40 días sé si gané o perdí.»</li>
+      <li><b>No sabés cuánto tenés que vender para no perder</b>«Vendo, pero no sé si alcanza para cubrir todo.»</li>
       <li><b>Las cuentas no cierran</b>«El papel dice una cosa, la caja otra y el banco, otra distinta.»</li>
       <li><b>Los costos suben sin avisar</b>«La mercadería subió y me enteré tres semanas después, vendiendo a pérdida.»</li>
+      <li><b>No sabés qué te deja plata</b>«Vendo mucho de algo y no sé si me conviene.»</li>
     </ul>
   </div>
 </section>
 
-<!-- 3 · SOLUCIÓN -->
-<section>
+<!-- 3 · LO QUE CUESTA NO SABER -->
+<section style="padding-bottom:20px">
   <div class="wrap">
-    <div class="eyebrow" style="color:#946200">Pymetrics Control Real</div>
-    <h2 style="margin-top:10px">Tu administración, sin sumar un empleado.</h2>
-    <ul class="sol">
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Bancos, cajas y billeteras al centavo.</b> Sin pagos repetidos ni comisiones perdidas.</span></li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Tu costo de mercadería, cada semana.</b> Para corregir a tiempo, no al final.</span></li>
-      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>El día 10 sabés si ganaste o perdiste.</b> Si el informe llega tarde por nosotros, ese mes no se cobra.</span></li>
+    <h2>Lo que te cuesta no saber</h2>
+    <div class="costo">
+      <p>Un pago repetido, una comisión que nadie mira o un trago que vendés por debajo del costo no se ven en la caja del día. Se ven a fin de año, cuando ya no hay nada que hacer.</p>
+      <p><b style="color:#111827">Cada mes que cerrás a ciegas es un mes que ya no podés corregir.</b></p>
+    </div>
+  </div>
+</section>
+
+<!-- 4 · LA OFERTA -->
+<section id="oferta">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#946200">Pymetrics Control Real Gastronomía</div>
+    <h2 style="margin-top:10px">Tus números al centavo en 30 días.</h2>
+    <p style="margin:0;font-size:16px;line-height:1.55;color:#566072">Tu administración, sin sumar un empleado. Esto es todo lo que recibís:</p>
+    <ul class="stack">
+      <li><span><b>Bancos, cajas y billeteras al centavo, cada semana</b>Lo que haría un administrativo en relación de dependencia.</span><span class="val">≈ 1,4 sueldos/mes</span></li>
+      <li><span><b>Informe semanal</b>Costo de mercadería e incongruencias de caja, para corregir a tiempo.</span><span class="val">≈ 0,5 sueldo/mes</span></li>
+      <li><span><b>Informe mensual antes del día 10</b>Si ganaste o perdiste, cuánto y por qué.</span><span class="val">≈ 0,5 sueldo/mes</span></li>
+      <li><span><b>Automatizaciones</b>Facturas con foto, clasificación del extracto y auditoría de movimientos. No cargás nada a mano.</span><span class="val">≈ 0,3 sueldo/mes</span></li>
     </ul>
 
-    <h3 style="margin:36px 0 12px;font-size:17px;font-weight:800">Lo que ya pasó con clientes reales</h3>
+    <h3 class="bonos-tit">Bonos de arranque, sin costo</h3>
+    <p class="bonos-sub">Para los que arrancan <strong>antes del 15 de enero</strong> o hasta completar los 10 lugares del mes.</p>
+    <ul class="stack bono">
+      <li><span><b>Configuración inicial completa</b>Bancos, billeteras, cajas, proveedores y cierre diario en el celular, listos para usar.</span><span class="val">≈ 1 sueldo</span></li>
+      <li><span><b>Revisión inicial de 3 meses</b>Revisamos tus movimientos. Si algo se está escapando, lo ves; si no, lo confirmás.</span><span class="val">≈ 1 sueldo</span></li>
+      <li><span><b>Cuánto tenés que vender para no perder</b>Tu punto de equilibrio, calculado y explicado en simple.</span><span class="val">≈ 0,5 sueldo</span></li>
+      <li><span><b>Costeo de tus 20 productos más vendidos</b>Costo y margen real de cada plato o trago.</span><span class="val">≈ 1 sueldo</span></li>
+      <li><span><b>Capacitación para tu equipo</b>Para que el encargado haga bien el cierre diario y las facturas con foto.</span><span class="val">≈ 0,5 sueldo</span></li>
+    </ul>
+
+    <div class="total">
+      <div class="fila"><span>Servicio mensual</span><span>≈ 3 sueldos/mes</span></div>
+      <div class="fila"><span>Bonos de arranque</span><span>≈ 4 sueldos</span></div>
+      <div class="precio-final"><span>Tu inversión</span><strong>La mitad del sueldo de un camarero por mes</strong></div>
+      <p class="nota-p">Por local, con factura. Con varios locales lo ajustamos. Valores de referencia en sueldos de camarero (convenio gastronómico).</p>
+    </div>
+    <div style="margin-top:22px"><a class="btn btn-wa" data-cta="whatsapp" data-lugar="oferta" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20mi%20diagn%C3%B3stico%20gratis%3A%20saber%20cu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%20plata">Estoy interesado <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="riesgo">Primera consulta gratis · 15 minutos · Sin extractos ni claves</p></div>
+  </div>
+</section>
+
+<!-- 5 · LO ÚNICO QUE HACÉS VOS -->
+<section class="dark">
+  <div class="wrap">
+    <h2 style="color:#FFFFFF">Lo único que hacés vos</h2>
+    <ul class="vos">
+      <li><span>1</span><div><b>Una vez por semana nos mandás los extractos.</b> Nunca te pedimos claves.</div></li>
+      <li><span>2</span><div><b>Cada noche hacés el cierre de caja en el celular.</b></div></li>
+      <li><span>3</span><div><b>Las facturas, les sacás una foto.</b></div></li>
+    </ul>
+    <p style="margin:22px 0 0;font-size:17px;font-weight:700;color:#FFFFFF">Todo lo demás lo hacemos nosotros.</p>
+  </div>
+</section>
+
+<!-- 6 · CUÁNDO VES RESULTADOS -->
+<section>
+  <div class="wrap">
+    <h2>Cuándo ves resultados</h2>
+    <ul class="linea">
+      <li><b>Semana 1</b>Revisión inicial y primer informe semanal.</li>
+      <li><b>Semanas 2 y 3</b>Cuánto tenés que vender para no perder y el costeo de tus productos más vendidos.</li>
+      <li><b>Día 30</b>Bancos, cajas y billeteras al centavo. Garantizado.</li>
+      <li><b>Día 10 de cada mes</b>Tu resultado: si ganaste, cuánto y por qué.</li>
+    </ul>
+
+    <h3 style="margin:40px 0 12px;font-size:17px;font-weight:800">Lo que ya pasó con clientes reales</h3>
     <div class="casos">
       <div class="caso"><b>Un grupo de tres cafés:</b> encontramos y corregimos 20 pagos repetidos.</div>
       <div class="caso"><b>Un bar de zona norte:</b> 4 agujeros en el cierre, entre ellos sueldos sin cargar y débitos contados dos veces.</div>
       <div class="caso"><b>Otro bar:</b> 83 productos cambiaron de costo al corregir su planilla. Un trago bajó 12,3%.</div>
     </div>
+  </div>
+</section>
 
-    <div class="fundador">
-      <img src="/assets/lenrik-foto.jpeg" alt="Lenrik Guerrero, fundador de Pymetrics" width="768" height="1364" loading="lazy">
-      <p style="margin:0;font-size:15.5px;line-height:1.55;color:#566072"><b style="color:#111827">Soy Lenrik Guerrero.</b> Hace más de 10 años que ordeno los números de negocios gastronómicos. La charla la hacés conmigo.</p>
+<!-- 7 · GARANTÍAS -->
+<section style="padding-top:12px">
+  <div class="wrap">
+    <h2>El riesgo es nuestro</h2>
+    <div class="garantias">
+      <div class="garantia"><b>Garantía de satisfacción</b>Si en 30 días no estás contento con el servicio, te devolvemos la plata.</div>
+      <div class="garantia"><b>Garantía en tiempo y forma</b>Tus números al centavo y el informe antes del día 10. Si llega tarde por nosotros, ese mes no se cobra.</div>
+      <div class="garantia"><b>Sin permanencia</b>Te vas cuando quieras, sin condiciones, y te llevás toda la información de tu empresa.</div>
+      <div class="garantia"><b>Confidencialidad firmada</b>Antes de arrancar firmamos un acuerdo de confidencialidad para cuidar los datos de tu empresa.</div>
     </div>
   </div>
 </section>
 
-<!-- 4 · CÓMO SIGUE -->
+<!-- 8 · QUIÉN ESTÁ DETRÁS -->
 <section class="dark">
   <div class="wrap">
-    <h2 style="color:#FFFFFF">Cómo sigue</h2>
-    <ul class="pasos">
-      <li><span>1</span><div><b>Me escribís por WhatsApp</b>O dejás tus datos abajo y te llamo yo.</div></li>
-      <li><span>2</span><div><b>Charlamos 15 minutos</b>Cinco preguntas sobre tu local. No te pido extractos ni claves.</div></li>
-      <li><span>3</span><div><b>Te digo si te sirve</b>Y si te sirve, cómo arrancaríamos. Sin compromiso.</div></li>
-    </ul>
-    <a class="btn btn-wa" data-cta="whatsapp" data-lugar="como-sigue" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20tengo%20un%20local%20gastron%C3%B3mico%20y%20quiero%20saber%20cu%C3%A1nto%20gano%20de%20verdad">Escribirme por WhatsApp</a>
+    <div class="fundador" style="margin-top:0">
+      <img src="/assets/lenrik-foto.jpeg" alt="Lenrik Guerrero, fundador de Pymetrics" width="768" height="1364" loading="lazy">
+      <p style="margin:0;font-size:15.5px;line-height:1.55;color:#B6BFCC"><b style="color:#FFFFFF">Soy Lenrik Guerrero.</b> Hace más de 10 años que ordeno los números de negocios gastronómicos. La primera consulta la hacés conmigo, no con un vendedor.</p>
+    </div>
+    <p class="contador" style="background:rgba(255,255,255,.06);color:#FFFFFF">Tu contador mira hacia atrás. Nosotros trabajamos tu presente y vemos tu futuro.</p>
   </div>
 </section>
 
-<!-- 5 · FORMULARIO OPCIONAL -->
+<!-- 9 · PARA QUIÉN ES -->
+<section style="padding-bottom:20px">
+  <div class="wrap">
+    <h2>¿Es para vos?</h2>
+    <div class="quien">
+      <div class="si"><b>Sí, si…</b>tenés uno o más locales gastronómicos abiertos, vendés todos los días y querés decidir con números.</div>
+      <div class="no"><b>Todavía no, si…</b>aún no abriste tu local.</div>
+    </div>
+  </div>
+</section>
+
+<!-- 10 · PREGUNTAS FRECUENTES -->
+<section>
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Qué pasa en la primera consulta?</summary><p>Son 15 minutos y cinco preguntas sobre tu local. Te digo cuánto tenés que vender para no perder plata. Si no te sirve lo nuestro, te lo digo.</p></details>
+    <details><summary>¿Tengo que darles las claves del banco?</summary><p>Nunca. Solo extractos. Y antes de arrancar firmamos un acuerdo de confidencialidad.</p></details>
+    <details><summary>¿Cuánto tiempo me lleva a mí?</summary><p>El cierre diario en el celular y mandar los extractos una vez por semana. Las facturas, con una foto.</p></details>
+    <details><summary>¿Y mi contador?</summary><p>Sigue con lo suyo. Tu contador mira hacia atrás; nosotros trabajamos tu presente y vemos tu futuro.</p></details>
+    <details><summary>¿Cuánto cuesta si tengo varios locales?</summary><p>La mitad del sueldo de un camarero por mes, por local. Con varios locales lo ajustamos.</p></details>
+    <details><summary>¿Hay permanencia?</summary><p>No. Te vas cuando quieras, sin condiciones, y te llevás toda la información de tu empresa.</p></details>
+  </div>
+</section>
+
+<!-- 11 · CIERRE Y CÓMO SIGUE -->
+<section class="dark">
+  <div class="wrap">
+    <h2 style="color:#FFFFFF">Cada mes que cerrás a ciegas es un mes que ya no podés corregir.</h2>
+    <ul class="pasos">
+      <li><span>1</span><div><b>Me escribís por WhatsApp</b>O dejás tus datos abajo y te llamo yo.</div></li>
+      <li><span>2</span><div><b>Charlamos 15 minutos</b>Y te llevás cuánto tenés que vender para no perder plata.</div></li>
+      <li><span>3</span><div><b>Si te sirve, arrancamos</b>Si no, te lo digo. Sin compromiso.</div></li>
+    </ul>
+    <a class="btn btn-wa" data-cta="whatsapp" data-lugar="cierre" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20mi%20diagn%C3%B3stico%20gratis%3A%20saber%20cu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%20plata">Estoy interesado <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="cupo">Tomo hasta 10 locales nuevos por mes. Los bonos de arranque valen hasta el 15 de enero.</p>
+  </div>
+</section>
+
+<!-- 12 · FORMULARIO OPCIONAL -->
 <section id="te-llamo">
   <div class="wrap">
     <h2>¿Preferís que te llame?</h2>
@@ -179,7 +333,7 @@ fbq('track','PageView');
   <div class="wrap">Pymetrics Control Real · Administración para cafeterías, bares, restós y grupos gastronómicos</div>
 </footer>
 
-<div class="barra"><a class="btn btn-wa" data-cta="whatsapp" data-lugar="barra" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20tengo%20un%20local%20gastron%C3%B3mico%20y%20quiero%20saber%20cu%C3%A1nto%20gano%20de%20verdad">Estoy interesado</a></div>
+<div class="barra"><a class="btn btn-wa" data-cta="whatsapp" data-lugar="barra" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20mi%20diagn%C3%B3stico%20gratis%3A%20saber%20cu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%20plata">Estoy interesado</a></div>
 
 <script>
 var params=new URLSearchParams(location.search);
