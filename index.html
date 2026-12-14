@@ -3,15 +3,15 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Pymetrics Control Real · Tu administración, sin sumar un empleado</title>
-<meta name="description" content="Pymetrics Control Real: una app propia y un equipo que lleva la administración de tu cafetería, bar, resto o grupo gastronómico. Bancos, cajas y billeteras virtuales al centavo, tu costo de mercadería cada semana y el informe del mes el día 10.">
+<title>Vendés todos los días. ¿Sabés cuánta plata te queda? · Pymetrics</title>
+<meta name="description" content="Para dueños de cafeterías, bares y restós. Te decimos cada semana si tu local gana o pierde plata, y por qué. Primera consulta gratis: cuánto tenés que vender para no perder plata.">
 <meta name="theme-color" content="#111827">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect x='0' y='26' width='7' height='14' rx='1.5' fill='%23111827' opacity='.4'/%3E%3Crect x='10' y='20' width='7' height='20' rx='1.5' fill='%23111827' opacity='.6'/%3E%3Crect x='20' y='12' width='7' height='28' rx='1.5' fill='%23111827' opacity='.8'/%3E%3Crect x='30' y='4' width='7' height='36' rx='1.5' fill='%23111827'/%3E%3Cline x1='2' y1='36' x2='36' y2='5' stroke='%23F2B541' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E">
 
 <!-- Open Graph -->
 <meta property="og:type" content="website">
-<meta property="og:title" content="Pymetrics Control Real · Tu administración, sin sumar un empleado">
-<meta property="og:description" content="Pymetrics Control Real: una app propia y un equipo que lleva la administración de tu cafetería, bar, resto o grupo gastronómico. Bancos, cajas y billeteras virtuales al centavo, tu costo de mercadería cada semana y el informe del mes el día 10.">
+<meta property="og:title" content="Vendés todos los días. ¿Sabés cuánta plata te queda?">
+<meta property="og:description" content="Para dueños de cafeterías, bares y restós. Te decimos cada semana si tu local gana o pierde plata, y por qué. Primera consulta gratis: cuánto tenés que vender para no perder plata.">
 <meta property="og:url" content="https://pymetricsagencia.com/">
 <meta property="og:site_name" content="Pymetrics">
 <meta property="og:locale" content="es_AR">
@@ -20,8 +20,8 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Pymetrics: tu administración, sin sumar un empleado">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Pymetrics Control Real · Tu administración, sin sumar un empleado">
-<meta name="twitter:description" content="Pymetrics Control Real: una app propia y un equipo que lleva la administración de tu cafetería, bar, resto o grupo gastronómico. Bancos, cajas y billeteras virtuales al centavo, tu costo de mercadería cada semana y el informe del mes el día 10.">
+<meta name="twitter:title" content="Vendés todos los días. ¿Sabés cuánta plata te queda?">
+<meta name="twitter:description" content="Para dueños de cafeterías, bares y restós. Te decimos cada semana si tu local gana o pierde plata, y por qué. Primera consulta gratis: cuánto tenés que vender para no perder plata.">
 <meta name="twitter:image" content="https://pymetricsagencia.com/assets/og-image.png">
 <link rel="canonical" href="https://pymetricsagencia.com/">
 
@@ -29,56 +29,106 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-html,body{margin:0;padding:0}
-body{font-family:'Plus Jakarta Sans',-apple-system,system-ui,sans-serif;background:#F7F8FA;color:#111827;-webkit-font-smoothing:antialiased}
-a{color:inherit;text-decoration:none}
-img{max-width:100%}
-section[id],header[id]{scroll-margin-top:78px}
-
-@keyframes pm-marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
-@keyframes pm-marquee-rev{from{transform:translateX(-50%)}to{transform:translateX(0)}}
-
-summary{list-style:none;cursor:pointer}
-summary::-webkit-details-marker{display:none}
-details[open] .pm-chev{transform:rotate(180deg)}
-
-/* ---- hover states (reemplazan el style-hover del prototipo) ---- */
-.nav-link{transition:color .15s}
-.nav-link:hover{color:#FFFFFF}
-.btn-amber{transition:background .18s}
-.btn-amber:hover{background:#E0A02A;color:#111827}
-.btn-outline{transition:background .18s}
-.btn-outline:hover{background:#EDF0F4}
-.btn-navy{transition:opacity .18s}
-.btn-navy:hover{opacity:.85;color:#FFFFFF}
-
-/* ---- responsive ---- */
-@media (max-width:960px){
-  .grid-4{grid-template-columns:repeat(2,1fr)!important}
-  .grid-tech{grid-template-columns:1fr!important;gap:36px!important}
-  .grid-bio{grid-template-columns:1fr!important;gap:40px!important}
-  .grid-comp{grid-template-columns:1fr!important}
-  .grid-pasos{grid-template-columns:1fr!important;gap:20px!important;max-width:420px!important}
-  .grid-garantia{grid-template-columns:1fr!important}
-  .grid-diag{grid-template-columns:1fr!important;gap:32px!important}
-}
-@media (max-width:760px){
-  .nav-links{display:none!important}
-}
-@media (max-width:640px){
-  .grid-2{grid-template-columns:1fr!important}
-  .grid-4{grid-template-columns:1fr!important}
-  .hero-stats{display:grid!important;grid-template-columns:1fr 1fr;gap:22px 26px}
-  .hero-div{display:none!important}
-}
-
-@media (prefers-reduced-motion:reduce){
-  html{scroll-behavior:auto}
-  .pm-marquee-row{animation:none!important}
-}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:'Plus Jakarta Sans',-apple-system,system-ui,sans-serif;background:#F7F8FA;color:#111827;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}img{max-width:100%}
+.wrap{max-width:760px;margin:0 auto;padding:0 20px}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:700;color:#646D7E}
+h1{margin:14px 0 0;font-weight:800;font-size:clamp(34px,8.5vw,56px);line-height:1.06;letter-spacing:-.03em;text-wrap:balance}
+h2{margin:0 0 14px;font-weight:800;font-size:clamp(25px,6.2vw,36px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance}
+h3{margin:0 0 6px;font-size:17px;font-weight:800}
+p{text-wrap:pretty}
+.lead{margin:18px 0 0;font-size:18.5px;line-height:1.55;color:#4B5565}
+.txt{margin:0;font-size:16.5px;line-height:1.6;color:#4B5565}
+section{padding:56px 0}
+.dark{background:#111827;color:#FFFFFF}.dark .txt,.dark p{color:#C3CAD5}.dark h2,.dark h3{color:#FFFFFF}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:58px;padding:0 22px;border-radius:12px;font-size:16.5px;font-weight:800;border:0;cursor:pointer;font-family:inherit;width:100%;text-align:center;line-height:1.25}
+.btn-wa{background:#F2B541;color:#111827}.btn-wa:active{transform:translateY(1px)}
+.riesgo{margin:12px 0 0;text-align:center;font-size:14px;font-weight:600;color:#646D7E}.dark .riesgo{color:#B6BFCC}
+.link-sec{display:block;text-align:center;margin-top:12px;font-size:15px;font-weight:600;color:#566072;text-decoration:underline;text-underline-offset:3px}
+.card{background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:18px 20px}
+.hero-pie{display:grid;grid-template-columns:1fr 104px;gap:16px;align-items:end;margin-top:24px}
+.hero-pie img{display:block;width:104px;height:auto;border-radius:12px}
+.hero-pie p{margin:8px 0 0;font-size:14px;line-height:1.5;color:#566072}
+.precio{font-size:15px;line-height:1.5;color:#566072}.precio strong{color:#111827}
+.preguntas{list-style:none;margin:22px 0 0;padding:0;display:grid;gap:12px;counter-reset:q}
+.preguntas li{display:flex;gap:14px;align-items:flex-start;background:rgba(255,255,255,.06);border-radius:12px;padding:16px 18px;font-size:17px;line-height:1.45;font-weight:700;color:#FFFFFF}
+.preguntas span{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:#F2B541;color:#111827;font-size:14px;font-weight:800}
+.veredicto{margin:20px 0 0;padding:16px 18px;border-left:4px solid #F2B541;border-radius:10px;background:rgba(255,255,255,.06);font-size:16.5px;line-height:1.55;color:#FFFFFF}
+.balde{display:grid;gap:16px;align-items:center;grid-template-columns:96px 1fr;margin:6px 0 22px}
+.agujeros{display:grid;gap:10px;grid-template-columns:1fr 1fr}
+.agujeros div{background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:14px 14px;font-size:14.5px;line-height:1.45;color:#566072}
+.agujeros b{display:block;color:#111827;font-size:15px;margin-bottom:2px}
+.porque{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.porque li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#4B5565}
+.porque b{color:#111827}
+.pasos3{display:grid;gap:14px;margin-top:8px}
+.paso{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start}
+.paso .n{width:44px;height:44px;border-radius:12px;background:#F2B541;color:#111827;font-weight:800;font-size:19px;display:flex;align-items:center;justify-content:center}
+.paso p{margin:2px 0 0;font-size:15.5px;line-height:1.5}
+.app{display:grid;grid-template-columns:1fr 150px;gap:18px;align-items:center;margin-top:26px}
+.app img{display:block;width:150px;height:auto;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.35)}
+.app p{margin:0;font-size:14px;line-height:1.5}
+.paraque{display:grid;gap:12px}
+.paraque div{display:grid;grid-template-columns:34px 1fr;gap:12px;align-items:start;font-size:16px;line-height:1.5;color:#4B5565}
+.paraque i{font-style:normal;display:flex;align-items:center;justify-content:center;width:34px;height:34px;border-radius:10px;background:#111827;color:#F2B541;font-weight:800}
+.paraque b{color:#111827}
+.stack{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
+.stack li{display:flex;justify-content:space-between;gap:14px;align-items:flex-start;background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:14px 16px;font-size:15px;line-height:1.45;color:#566072}
+.stack b{display:block;color:#111827;font-size:15.5px}
+.stack .val{flex-shrink:0;font-size:13px;font-weight:700;color:#646D7E;white-space:nowrap;text-align:right}
+.stack.bono li{border-left:4px solid #F2B541}
+.sub{margin:30px 0 4px;font-size:17px;font-weight:800}.sub-n{margin:0;font-size:14.5px;line-height:1.5;color:#566072}.sub-n strong{color:#111827}
+.total{margin-top:22px;background:#111827;color:#FFFFFF;border-radius:14px;padding:22px 20px}
+.total .fila{display:flex;justify-content:space-between;gap:12px;font-size:15px;color:#B6BFCC;padding:6px 0}
+.total .fin{display:flex;justify-content:space-between;gap:12px;align-items:baseline;border-top:1px solid rgba(255,255,255,.15);margin-top:8px;padding-top:14px}
+.total .fin span{font-size:15px;font-weight:700}.total .fin strong{font-size:20px;line-height:1.25;color:#F2B541;text-align:right}
+.total p{margin:10px 0 0;font-size:13.5px;line-height:1.5;color:#B6BFCC}
+.vs{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.vs div{border-radius:14px;padding:18px 16px;font-size:14.5px;line-height:1.5}
+.vs .a{background:#EEF0F3;color:#566072}.vs .b{background:#111827;color:#C3CAD5}
+.vs b{display:block;font-size:16px;margin-bottom:8px}.vs .a b{color:#111827}.vs .b b{color:#F2B541}
+.vs ul{margin:0;padding-left:18px}.vs li{margin:4px 0}
+.vos{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.vos li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#4B5565}.vos b{color:#111827}
+.linea{list-style:none;margin:0;padding:0 0 0 18px;border-left:2px solid #D6DAE1;display:grid;gap:18px}
+.linea li{position:relative;font-size:15.5px;line-height:1.5;color:#566072}
+.linea li:before{content:"";position:absolute;left:-25px;top:6px;width:12px;height:12px;border-radius:50%;background:#F2B541}
+.linea b{display:block;color:#111827;font-size:16px}
+.casos{display:grid;gap:10px}
+.caso{background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:16px 18px;font-size:15.5px;line-height:1.5;color:#566072}.caso b{color:#111827}
+.clientes{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.clientes span{font-size:13px;font-weight:700;color:#566072;background:#FFFFFF;border:1px solid #E4E7EC;border-radius:999px;padding:6px 11px}
+.garantias{display:grid;gap:12px;grid-template-columns:1fr 1fr}
+.garantia{background:#FFFFFF;border:2px solid #F2B541;border-radius:14px;padding:16px 16px;font-size:14.5px;line-height:1.5;color:#566072}
+.garantia b{display:block;color:#111827;font-size:16px;margin-bottom:2px}
+.fundador{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center}
+.fundador img{display:block;width:120px;height:auto;border-radius:12px}
+.cita{margin:22px 0 0;padding:16px 18px;border-left:4px solid #F2B541;background:rgba(255,255,255,.06);border-radius:10px;font-size:17px;line-height:1.5;font-weight:700;color:#FFFFFF}
+details{background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:0 18px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;padding:16px 0;font-size:16px;font-weight:700;display:flex;justify-content:space-between;gap:12px}
+summary::-webkit-details-marker{display:none}summary:after{content:"+";font-weight:800;color:#946200}details[open] summary:after{content:"–"}
+details p{margin:0 0 16px;font-size:15.5px;line-height:1.55;color:#566072}
+.cierre-pasos{list-style:none;margin:0 0 26px;padding:0;display:grid;gap:14px}
+.cierre-pasos li{display:flex;gap:14px;align-items:flex-start}
+.cierre-pasos span{flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:30px;height:30px;border-radius:9px;background:#F2B541;color:#111827;font-size:14px;font-weight:800}
+.cierre-pasos b{display:block;color:#FFFFFF;font-size:16px}.cierre-pasos div{font-size:15px;line-height:1.5;color:#C3CAD5}
+.cupo{margin:16px 0 0;padding:12px 14px;border-radius:10px;background:rgba(242,181,65,.14);color:#FFFFFF;font-size:14.5px;line-height:1.5;text-align:center}
+form{display:grid;gap:12px;margin-top:18px}
+label{font-size:14px;font-weight:600;color:#111827}
+input,select{width:100%;margin-top:6px;height:50px;padding:0 14px;border:1px solid #D6DAE1;border-radius:10px;font-size:16px;font-family:inherit;background:#FFFFFF;color:#111827}
+input:focus,select:focus{outline:2px solid #F2B541;border-color:#F2B541}
+.btn-form{background:#111827;color:#FFFFFF}
+.nota{font-size:13.5px;line-height:1.5;color:#646D7E}
+.ok{display:none;background:#FFFFFF;border-left:4px solid #F2B541;border-radius:10px;padding:16px 18px;font-size:15.5px;line-height:1.5}
+.hp{position:absolute;left:-9999px}
+footer{padding:28px 0 120px;font-size:13px;color:#8B95A7;text-align:center;line-height:1.6}
+.barra{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,248,250,.96);border-top:1px solid #E4E7EC;z-index:10}
+.barra .btn{max-width:680px;margin:0 auto}
+@media (max-width:420px){.agujeros,.garantias,.vs{grid-template-columns:1fr}}
+@media (min-width:760px){.barra{display:none}footer{padding-bottom:40px}}
 </style>
+
 <script>window.va=window.va||function(){(window.vaq=window.vaq||[]).push(arguments)};</script>
 <script defer src="/_vercel/insights/script.js"></script>
 <!-- Meta Pixel (Lenrik / pymetrics) -->
@@ -91,444 +141,301 @@ fbq('track','PageView');
 </head>
 <body>
 
-<div style="min-height:100vh;background:#F7F8FA">
+<header style="background:#111827">
+  <div class="wrap" style="display:flex;align-items:center;justify-content:space-between;height:60px">
+    <a href="/" aria-label="Pymetrics"><svg width="130" height="26" viewBox="0 0 200 40" fill="none" style="display:block"><rect x="0" y="26" width="7" height="14" rx="1.5" fill="#FFFFFF" opacity=".35"></rect><rect x="10" y="20" width="7" height="20" rx="1.5" fill="#FFFFFF" opacity=".5"></rect><rect x="20" y="12" width="7" height="28" rx="1.5" fill="#FFFFFF" opacity=".7"></rect><rect x="30" y="4" width="7" height="36" rx="1.5" fill="#FFFFFF" opacity=".92"></rect><line x1="2" y1="36" x2="36" y2="5" stroke="#F2B541" stroke-width="2.5" stroke-linecap="round"></line><text x="48" y="28" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="0.06em">PYMETRICS</text></svg></a>
+    <span style="font-size:13px;font-weight:600;color:#B6BFCC">+10 años · +28 negocios</span>
+  </div>
+</header>
 
-  <!-- NAV — barra navy -->
-  <nav style="background:#111827;position:sticky;top:0;z-index:50">
-    <div style="display:flex;align-items:center;justify-content:space-between;max-width:1200px;margin:0 auto;padding:16px clamp(20px,4vw,56px)">
-      <a href="#top" aria-label="Pymetrics, inicio"><svg width="150" height="30" viewBox="0 0 200 40" fill="none" style="display:block"><rect x="0" y="26" width="7" height="14" rx="1.5" fill="#FFFFFF" opacity=".35"></rect><rect x="10" y="20" width="7" height="20" rx="1.5" fill="#FFFFFF" opacity=".5"></rect><rect x="20" y="12" width="7" height="28" rx="1.5" fill="#FFFFFF" opacity=".7"></rect><rect x="30" y="4" width="7" height="36" rx="1.5" fill="#FFFFFF" opacity=".92"></rect><line x1="2" y1="36" x2="36" y2="5" stroke="#F2B541" stroke-width="2.5" stroke-linecap="round"></line><text x="48" y="28" font-family="'Plus Jakarta Sans',sans-serif" font-weight="800" font-size="19" fill="#FFFFFF" letter-spacing="0.06em">PYMETRICS</text></svg></a>
-      <div style="display:flex;align-items:center;gap:26px;font-size:14px;font-weight:600;color:#B6BFCC">
-        <div class="nav-links" style="display:flex;align-items:center;gap:26px">
-          <a href="#como-funciona" class="nav-link">Cómo funciona</a>
-          <a href="#servicios" class="nav-link">Qué incluye</a>
-          <a href="#garantia" class="nav-link">Garantía</a>
-          <a href="#casos" class="nav-link">Casos</a>
-          <a href="#nosotros" class="nav-link">Nosotros</a>
-        </div>
-        <a href="https://wa.me/5491137823285?text=Hola%20Len!%20Quiero%20el%20diagn%C3%B3stico%20gratis%20de%20Pymetrics" data-cta="whatsapp" data-lugar="nav" class="btn-amber" style="display:inline-flex;align-items:center;height:42px;padding:0 20px;background:#F2B541;color:#111827;border-radius:10px;font-weight:700;cursor:pointer">Diagnóstico gratis →</a>
-      </div>
+<!-- 1 · PRIMERA PANTALLA: el problema, en una pregunta -->
+<section style="padding-top:40px">
+  <div class="wrap">
+    <div class="eyebrow">Para dueños de cafeterías, bares y restós</div>
+    <h1>Vendés todos los días. ¿Sabés cuánta plata te queda?</h1>
+    <p class="lead">Cada semana te decimos, en simple, si tu local gana o pierde plata y por qué. Vos atendés el local; nosotros hacemos los números.</p>
+    <div style="margin-top:26px">
+      <a class="btn btn-wa" data-cta="whatsapp" data-lugar="hero" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20saber%20si%20mi%20local%20gana%20plata.%20%C2%BFCu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%3F">Quiero saber si mi local gana plata <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <p class="riesgo">Primera consulta gratis: te digo cuánto tenés que vender por día para no perder plata.</p>
+      <a class="link-sec" href="#te-llamo">Prefiero que me llamen</a>
     </div>
-  </nav>
+    <div class="hero-pie">
+      <div class="card" style="padding:14px 16px">
+        <div class="precio"><strong>Precio:</strong> la mitad del sueldo de un camarero por mes, por local, con factura.</div>
+        <p>Lo hacés con Lenrik Guerrero y su equipo: más de 10 años ordenando los números de 28 negocios gastronómicos.</p>
+      </div>
+      <img src="/assets/lenrik-foto.jpeg" alt="Lenrik Guerrero, fundador de Pymetrics" width="768" height="1364">
+    </div>
+  </div>
+</section>
 
-  <!-- HERO — problema primero -->
-  <header id="top" style="max-width:1200px;margin:0 auto;padding:70px clamp(20px,4vw,56px) 80px">
-    <div style="font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#646D7E;margin-bottom:22px">Pymetrics Control Real · Para cafeterías, bares, restós y grupos gastronómicos</div>
-    <h1 style="margin:0;font-weight:800;font-size:clamp(40px,5.4vw,68px);line-height:1.05;letter-spacing:-.03em;text-wrap:balance;max-width:19ch">Tu administración, <span style="position:relative;white-space:nowrap">sin sumar<span style="position:absolute;left:0;right:0;bottom:6px;height:12px;background:#F2B541;opacity:.45;z-index:-1;border-radius:2px"></span></span> un empleado.</h1>
-    <p style="margin:26px 0 0;font-size:19px;line-height:1.6;color:#566072;max-width:56ch;text-wrap:pretty">Una app propia y un equipo que concilia, audita y cierra tu mes, desde la mitad del sueldo de un camarero. Bancos, cajas y billeteras virtuales al centavo. Cada semana sabés cómo venís con el costo de mercadería, y el día 10, si ganaste o perdiste plata. Si no cumplimos, no lo pagás.</p>
-    <div style="display:flex;align-items:center;gap:18px;margin-top:36px;flex-wrap:wrap">
-      <a href="https://wa.me/5491137823285?text=Hola%20Len!%20Quiero%20el%20diagn%C3%B3stico%20gratis%20de%20Pymetrics" data-cta="whatsapp" data-lugar="hero" class="btn-amber" style="display:inline-flex;align-items:center;gap:9px;height:54px;padding:0 28px;background:#F2B541;color:#111827;border-radius:12px;font-size:16px;font-weight:700">Quiero el diagnóstico gratis<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      <a href="#servicios" class="btn-outline" style="display:inline-flex;align-items:center;height:54px;padding:0 24px;border:1px solid #D6DAE1;border-radius:12px;font-size:15px;font-weight:600;color:#111827;cursor:pointer">Ver qué incluye</a>
-    </div>
-    <p style="margin:18px 0 0;font-size:14.5px;line-height:1.55;color:#646D7E;max-width:60ch;text-wrap:pretty"><strong style="color:#111827">«Lo que no ves en tus números»:</strong> nos pasás un mes de extractos y en 7 días te mostramos lo que encontramos. <a href="#diagnostico" style="color:#946200;font-weight:700;text-decoration:underline;text-underline-offset:3px">Cómo es el diagnóstico</a></p>
-  </header>
+<!-- 2 · TEST DE 3 PREGUNTAS (para el que no sabe que tiene el problema) -->
+<section class="dark">
+  <div class="wrap">
+    <h2>Hacé esta prueba. Son 3 preguntas.</h2>
+    <p class="txt">Contestalas sin mirar ningún papel.</p>
+    <ol class="preguntas">
+      <li><span>1</span>¿Cuánta plata ganó tu local el mes pasado?</li>
+      <li><span>2</span>¿Cuánto tenés que vender por día para no perder plata?</li>
+      <li><span>3</span>¿Cuánto te cuesta hacer tu producto más vendido?</li>
+    </ol>
+    <p class="veredicto"><b>Si dudaste en una sola, no es culpa tuya.</b> Nadie te enseñó a leer los números del negocio. Pero mientras no lo sabés, tu local puede estar perdiendo plata sin que lo notes.</p>
+  </div>
+</section>
 
-  <!-- COMPARACIÓN -->
-  <section id="comparacion" style="background:#EDF0F4;padding:88px 0">
-    <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
-      <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;max-width:24ch;text-wrap:balance">Desde la mitad del sueldo de un camarero.</h2>
-      <p style="margin:0 0 44px;font-size:17px;line-height:1.6;color:#566072;max-width:54ch;text-wrap:pretty">Un camarero es una sola persona, y no hace la administración. Por menos de lo que gana uno, tenés un equipo administrativo entero.</p>
-      <div class="grid-comp" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-        <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:32px">
-          <h3 style="margin:0 0 22px;font-size:19px;font-weight:800">Sumar a alguien a la nómina</h3>
-          <ul style="list-style:none;margin:0;padding:0;display:grid;gap:18px">
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2.2" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Sueldo, cargas sociales, aguinaldo, vacaciones y ART.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2.2" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Si se enferma o renuncia, se frena todo.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2.2" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Una persona que sabe un poco de todo.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#B42318" stroke-width="2.2" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg><span>Nadie revisa lo que carga.</span></li>
-          </ul>
-        </div>
-        <div style="background:#111827;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:32px">
-          <h3 style="margin:0 0 22px;font-size:19px;font-weight:800;color:#F2B541">Pymetrics Control Real</h3>
-          <ul style="list-style:none;margin:0;padding:0;display:grid;gap:18px">
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2B541" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Un abono mensual, con factura, desde la mitad del sueldo básico de un camarero.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2B541" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Un equipo: tu administración no se frena.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2B541" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Administración, auditoría y automatizaciones.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#FFFFFF"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#F2B541" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Lo que carga uno, lo audita otro: menos errores.</span></li>
-          </ul>
-        </div>
-      </div>
+<!-- 3 · EL PROBLEMA, PARA UN CHICO DE 12 AÑOS -->
+<section>
+  <div class="wrap">
+    <h2>Tu local es un balde.</h2>
+    <div class="balde">
+      <svg width="96" height="96" viewBox="0 0 96 96" aria-hidden="true"><path d="M18 26h60l-8 56H26z" fill="#111827"/><ellipse cx="48" cy="26" rx="30" ry="7" fill="#F2B541"/><circle cx="36" cy="52" r="4" fill="#F7F8FA"/><circle cx="58" cy="62" r="4" fill="#F7F8FA"/><circle cx="44" cy="72" r="3.5" fill="#F7F8FA"/><path d="M36 56q-2 8 -6 14M58 66q2 8 6 12M44 75q0 6 -2 10" stroke="#F2B541" stroke-width="3" fill="none" stroke-linecap="round"/></svg>
+      <p class="txt">Vender es echarle agua. Si el balde tiene agujeros, podés echar agua todo el día y nunca se llena. Por eso vendés mucho y a fin de mes no queda nada.</p>
     </div>
-  </section>
+    <h3>Los agujeros más comunes</h3>
+    <div class="agujeros">
+      <div><b>Pagos repetidos</b>Una factura que se pagó dos veces.</div>
+      <div><b>Comisiones que nadie mira</b>Tarjetas y apps que se llevan más de lo que creés.</div>
+      <div><b>Productos a pérdida</b>Un plato o un trago que vendés por debajo de lo que cuesta.</div>
+      <div><b>La caja no cierra</b>El papel dice una cosa, la caja otra y el banco otra.</div>
+      <div><b>La mercadería sube</b>Y te enterás tres semanas después.</div>
+      <div><b>Cuentas a ciegas</b>Recién a los 40 días sabés si ganaste o perdiste.</div>
+    </div>
+    <h3 style="margin-top:30px">¿Por qué nadie los ve?</h3>
+    <ul class="porque">
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Porque la plata entra y sale por muchos lados:</b> caja, banco, Mercado Pago, tarjetas y proveedores. Nunca se juntan en un solo número.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Porque juntarlo lleva horas todos los días:</b> vos estás atendiendo el local y tu contador mira el pasado.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Porque un empleado administrativo es caro</b> y nadie revisa lo que carga.</span></li>
+    </ul>
+  </div>
+</section>
 
-  <!-- 01 · ¿TE SUENA? -->
-  <section style="background:#111827;padding:88px 0">
-    <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
-      <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;color:#FFFFFF;max-width:26ch;text-wrap:balance">Si marcás dos o más, tu negocio corre a ciegas.</h2>
-      <p style="margin:0 0 44px;font-size:16px;line-height:1.6;color:#8B95A7;max-width:54ch;text-wrap:pretty">No es culpa tuya. Nadie te enseñó a leer los números de tu negocio. Pero tiene solución.</p>
-      <div class="grid-2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px">
-        <div style="background:#1B2434;border-radius:14px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start">
-          <span style="font-size:13px;font-weight:800;color:#F2B541;margin-top:3px;font-variant-numeric:tabular-nums">01</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF;margin-bottom:4px">Vendés pero no sabés si ganás</div><p style="margin:0;font-size:15px;line-height:1.55;color:#8B95A7;text-wrap:pretty">«Cierro el mes y recién a los 40 días sé si gané o perdí.»</p></div>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start">
-          <span style="font-size:13px;font-weight:800;color:#F2B541;margin-top:3px;font-variant-numeric:tabular-nums">02</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF;margin-bottom:4px">Las cuentas no cierran</div><p style="margin:0;font-size:15px;line-height:1.55;color:#8B95A7;text-wrap:pretty">«El papel dice una cosa, mi caja dice otra y el banco, otra distinta.»</p></div>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start">
-          <span style="font-size:13px;font-weight:800;color:#F2B541;margin-top:3px;font-variant-numeric:tabular-nums">03</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF;margin-bottom:4px">Los costos suben sin avisar</div><p style="margin:0;font-size:15px;line-height:1.55;color:#8B95A7;text-wrap:pretty">«La mercadería subió y me enteré tres semanas después, vendiendo a pérdida.»</p></div>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start">
-          <span style="font-size:13px;font-weight:800;color:#F2B541;margin-top:3px;font-variant-numeric:tabular-nums">04</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF;margin-bottom:4px">Movimientos que no podés probar</div><p style="margin:0;font-size:15px;line-height:1.55;color:#8B95A7;text-wrap:pretty">«Sospecho que hay algo raro en la caja, pero no tengo cómo verlo.»</p></div>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start">
-          <span style="font-size:13px;font-weight:800;color:#F2B541;margin-top:3px;font-variant-numeric:tabular-nums">05</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF;margin-bottom:4px">Decisiones sin datos</div><p style="margin:0;font-size:15px;line-height:1.55;color:#8B95A7;text-wrap:pretty">«¿Abro otro local? ¿Contrato? Mi contador me habla del trimestre pasado; yo necesito saber qué hago el lunes.»</p></div>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:26px 28px;display:flex;gap:16px;align-items:flex-start">
-          <span style="font-size:13px;font-weight:800;color:#F2B541;margin-top:3px;font-variant-numeric:tabular-nums">06</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF;margin-bottom:4px">No hay tiempo para los números</div><p style="margin:0;font-size:15px;line-height:1.55;color:#8B95A7;text-wrap:pretty">«Sé que tendría que mirarlos. No tengo tiempo ni ganas: yo quiero atender mi negocio.»</p></div>
-        </div>
-      </div>
+<!-- 4 · CÓMO LO RESOLVEMOS, EN 3 PASOS -->
+<section class="dark">
+  <div class="wrap">
+    <h2>Nosotros tapamos los agujeros. Así:</h2>
+    <div class="pasos3">
+      <div class="paso"><div class="n">1</div><div><h3>Juntamos toda tu plata en un solo lugar</h3><p>Caja, banco, Mercado Pago, tarjetas y facturas. Vos nos mandás los extractos y sacás fotos de las facturas.</p></div></div>
+      <div class="paso"><div class="n">2</div><div><h3>Revisamos cada peso</h3><p>Lo que carga uno, lo revisa otro, y la app avisa sola cuando algo no cierra: pagos repetidos, cajas con diferencias, mercadería que sube.</p></div></div>
+      <div class="paso"><div class="n">3</div><div><h3>Te lo contamos en simple</h3><p>Cada semana, cuánto te cuesta la mercadería. Y el día 10, si ganaste o perdiste, cuánto y por qué.</p></div></div>
     </div>
-  </section>
+    <div class="app">
+      <p>Todo queda en tu propia app, privada, que ves desde el celular. <span style="display:block;margin-top:8px;font-size:12.5px;color:#8B95A7">Captura real de la app con un restaurante de ejemplo.</span></p>
+      <picture><source srcset="/assets/app-reporte-movil.webp" type="image/webp"><img src="/assets/app-reporte-movil.jpg" alt="Informe de la app de Pymetrics en el celular" width="585" height="1266" loading="lazy" decoding="async"></picture>
+    </div>
+  </div>
+</section>
 
-  <!-- 02 · CÓMO FUNCIONA -->
-  <section id="como-funciona" style="max-width:1200px;margin:0 auto;padding:88px clamp(20px,4vw,56px)">
-    <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;max-width:26ch;text-wrap:balance">Todo eso deja de ser tu trabajo.</h2>
-    <p style="margin:0 0 46px;font-size:17px;line-height:1.6;color:#566072;max-width:58ch;text-wrap:pretty">Somos tu área administrativa. Vos manejás tu negocio; nosotros cargamos, auditamos y te decimos exactamente qué está pasando con los números.</p>
-    <div class="grid-4" style="display:grid;grid-template-columns:repeat(4,1fr);gap:16px">
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:24px">
-        <span style="width:40px;height:40px;border-radius:10px;background:#F2B541;display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 4h6v3H9zM7 5H5v16h14V5h-2M9 12h6M9 16h4"/></svg></span>
-        <h3 style="margin:0 0 5px;font-size:16px;font-weight:700">Administración</h3>
-        <p style="margin:0;font-size:14px;line-height:1.55;color:#566072;text-wrap:pretty">Tu local cierra la venta del día en el celular. Nosotros cargamos facturas y pagos, y conciliamos bancos, cajas, billeteras virtuales y tarjetas.</p>
-      </div>
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:24px">
-        <span style="width:40px;height:40px;border-radius:10px;background:#F2B541;display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg></span>
-        <h3 style="margin:0 0 5px;font-size:16px;font-weight:700">Auditoría</h3>
-        <p style="margin:0;font-size:14px;line-height:1.55;color:#566072;text-wrap:pretty">Revisamos cada movimiento y te avisamos cuando algo no cierra: costos que suben, cajas con diferencias.</p>
-      </div>
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:24px">
-        <span style="width:40px;height:40px;border-radius:10px;background:#F2B541;display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 8l-5 4 5 4M16 8l5 4-5 4M13.5 5l-3 14"/></svg></span>
-        <h3 style="margin:0 0 5px;font-size:16px;font-weight:700">Programadores</h3>
-        <p style="margin:0;font-size:14px;line-height:1.55;color:#566072;text-wrap:pretty">Desarrollan y mantienen tu aplicación privada, con tus números al día.</p>
-      </div>
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:24px">
-        <span style="width:40px;height:40px;border-radius:10px;background:#F2B541;display:flex;align-items:center;justify-content:center;margin-bottom:14px"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="#111827" stroke-width="1.95" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8zM18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg></span>
-        <h3 style="margin:0 0 5px;font-size:16px;font-weight:700">Automatizaciones</h3>
-        <p style="margin:0;font-size:14px;line-height:1.55;color:#566072;text-wrap:pretty">Automatizamos la carga de facturas y la auditoría de movimientos: sacás la foto y los datos se completan, el extracto se clasifica solo y la app detecta lo cargado dos veces. Menos errores de carga.</p>
-      </div>
+<!-- 5 · PARA QUÉ TE SIRVE -->
+<section>
+  <div class="wrap">
+    <h2>¿Para qué te sirve saberlo?</h2>
+    <div class="paraque">
+      <div><i>1</i><span><b>Para darte cuenta a tiempo</b> cuando algo se escapa, y no a los 40 días.</span></div>
+      <div><i>2</i><span><b>Para corregir:</b> subir el precio de lo que vendés a pérdida, frenar un pago repetido, cambiar de proveedor. Es plata que vuelve a tu bolsillo.</span></div>
+      <div><i>3</i><span><b>Para dormir tranquilo y decidir sin miedo:</b> abrir otro local, contratar, tomarte vacaciones, saber cuánto le toca a cada socio.</span></div>
     </div>
-  </section>
+    <div style="margin-top:26px"><a class="btn btn-wa" data-cta="whatsapp" data-lugar="para-que" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20saber%20si%20mi%20local%20gana%20plata.%20%C2%BFCu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%3F">Quiero saber si mi local gana plata <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="riesgo">Primera consulta gratis por WhatsApp · 15 minutos · Sin extractos ni claves</p></div>
+  </div>
+</section>
 
-  <!-- 03 · QUÉ INCLUYE — Pymetrics Control Real -->
-  <section id="servicios" style="background:#EDF0F4;padding:88px 0">
-    <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
-      <div style="font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#946200;margin-bottom:14px">Pymetrics Control Real</div>
-      <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;max-width:30ch;text-wrap:balance">El control real sobre tus números, mes a mes.</h2>
-      <p style="margin:0 0 46px;font-size:16px;line-height:1.6;color:#566072;max-width:62ch;text-wrap:pretty">Un solo paquete: la app propia y un equipo que concilia, audita y cierra tu mes. La puesta en marcha y la migración van incluidas.</p>
-      <div style="font-size:13px;font-weight:800;letter-spacing:.08em;text-transform:uppercase;color:#646D7E;margin-bottom:14px">Todos los meses</div>
-      <div class="grid-2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:16px">
-        <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:26px 28px">
-          <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">¿La caja y el banco cuadran?</div>
-          <div style="font-size:17px;font-weight:700;margin-bottom:6px">Bancos y Cajas al Centavo</div>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#566072;text-wrap:pretty">Con los extractos que nos pasás semana a semana, dejamos tus bancos, cajas y billeteras virtuales como Mercado Pago iguales al centavo, con cada comisión de tarjeta registrada y sin pagos repetidos.</p>
-        </div>
-        <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:26px 28px">
-          <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">¿Estoy ganando plata?</div>
-          <div style="font-size:17px;font-weight:700;margin-bottom:6px">Mercadería cada semana e Informe del Día 10</div>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#566072;text-wrap:pretty">Cada semana, cómo venís con el costo de mercadería, para corregir a tiempo. Y el día 10, el resultado de los últimos tres meses, lo que ganaste separado de la plata que se movió, la deuda, las preguntas clave y cuánto tiene que poner cada socio y para qué.</p>
-        </div>
-        <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:26px 28px">
-          <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">¿Hay movimientos raros?</div>
-          <div style="font-size:17px;font-weight:700;margin-bottom:6px">Doble Control</div>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#566072;text-wrap:pretty">Lo que carga uno, lo revisa otro. Y alertas automáticas para los cheques sin debitar, las cargas dobles y los días sin cierre.</p>
-        </div>
-        <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:26px 28px">
-          <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">¿Qué le debo a cada proveedor?</div>
-          <div style="font-size:17px;font-weight:700;margin-bottom:6px">Pagos en Orden</div>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#566072;text-wrap:pretty">Facturas, vencimientos, cheques y echeqs, y la orden de pago de cada semana. Sabés qué pagar y cuándo.</p>
-        </div>
-        <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:26px 28px">
-          <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">¿La caja da distinto?</div>
-          <div style="font-size:17px;font-weight:700;margin-bottom:6px">La App del Local</div>
-          <p style="margin:0;font-size:15px;line-height:1.55;color:#566072;text-wrap:pretty">El cierre del día en el celular, cajas por turno con fondo, conteo y retiro, y permisos por persona: cada uno ve solo lo suyo.</p>
-        </div>
-        <div style="background:#111827;border-radius:14px;padding:26px 28px">
-          <div style="font-size:13px;font-weight:700;color:#F2B541;margin-bottom:12px">Al arrancar, una sola vez</div>
-          <ul style="list-style:none;margin:0;padding:0;display:grid;gap:12px">
-            <li style="font-size:15px;line-height:1.5;color:#B6BFCC;text-wrap:pretty"><strong style="color:#FFFFFF">Adiós al Excel.</strong> Tu historia migrada, con los saldos iguales a tu planilla.</li>
-            <li style="font-size:15px;line-height:1.5;color:#B6BFCC;text-wrap:pretty"><strong style="color:#FFFFFF">Carta Costeada.</strong> Cada plato y cada trago con su costo real y su margen, con la planilla corregida.</li>
-            <li style="font-size:15px;line-height:1.5;color:#B6BFCC;text-wrap:pretty"><strong style="color:#FFFFFF">Local Listo.</strong> Cajas, formas de pago, reglas del extracto, permisos y tareas configurados.</li>
-          </ul>
-        </div>
-      </div>
-      <p style="margin:28px 0 0;font-size:15px;line-height:1.6;color:#566072;max-width:80ch;text-wrap:pretty"><strong style="color:#111827">Además:</strong> sueldos desde la caja sin que la cajera vea los montos, resumen semanal de cuánto te falta para el punto de equilibrio, tareas del local con aviso diario por Telegram, y pedidos a proveedores con conteo de inventario. El punto de venta y la facturación se cotizan aparte.</p>
+<!-- 6 · LA OFERTA APILADA -->
+<section id="oferta" style="padding-top:20px">
+  <div class="wrap">
+    <div class="eyebrow" style="color:#946200">Pymetrics Control Real Gastronomía</div>
+    <h2 style="margin-top:10px">Tus números al centavo en 30 días.</h2>
+    <p class="txt">Tu administración, sin sumar un empleado. Esto es todo lo que recibís:</p>
+    <ul class="stack">
+      <li><span><b>Caja, banco y Mercado Pago iguales al centavo, cada semana</b>Lo que haría un administrativo en relación de dependencia.</span><span class="val">≈ 1,4 sueldos/mes</span></li>
+      <li><span><b>Informe semanal</b>Cuánto te cuesta la mercadería y qué caja no cerró, para corregir a tiempo.</span><span class="val">≈ 0,5 sueldo/mes</span></li>
+      <li><span><b>Informe del día 10</b>Si ganaste o perdiste, cuánto y por qué.</span><span class="val">≈ 0,5 sueldo/mes</span></li>
+      <li><span><b>Automatizaciones y alertas</b>Facturas con una foto, extracto que se ordena solo y avisos cuando algo se carga dos veces.</span><span class="val">≈ 0,3 sueldo/mes</span></li>
+    </ul>
+    <h3 class="sub">Bonos de arranque, sin costo</h3>
+    <p class="sub-n">Para los que arrancan <strong>antes del 15 de enero</strong> o hasta completar los 10 lugares del mes.</p>
+    <ul class="stack bono">
+      <li><span><b>Configuración inicial completa</b>Caja, banco, Mercado Pago, proveedores y el cierre del día en el celular, listos para usar.</span><span class="val">≈ 1 sueldo</span></li>
+      <li><span><b>Revisión de los últimos 3 meses</b>Si algo se está escapando, lo ves; si no, lo confirmás.</span><span class="val">≈ 1 sueldo</span></li>
+      <li><span><b>Cuánto tenés que vender para no perder</b>Tu punto de equilibrio, calculado y explicado en simple.</span><span class="val">≈ 0,5 sueldo</span></li>
+      <li><span><b>Costo real de tus 20 productos más vendidos</b>Sabés qué te deja plata y qué no.</span><span class="val">≈ 1 sueldo</span></li>
+      <li><span><b>Capacitación para tu equipo</b>Para que el encargado haga bien el cierre del día y las facturas con foto.</span><span class="val">≈ 0,5 sueldo</span></li>
+    </ul>
+    <div class="total">
+      <div class="fila"><span>Servicio mensual</span><span>≈ 3 sueldos por mes</span></div>
+      <div class="fila"><span>Bonos de arranque</span><span>≈ 4 sueldos</span></div>
+      <div class="fin"><span>Vos pagás</span><strong>La mitad del sueldo de un camarero por mes</strong></div>
+      <p>Por local, con factura. Con varios locales lo ajustamos. Valores de referencia en sueldos de camarero del convenio gastronómico.</p>
     </div>
-  </section>
+    <div style="margin-top:22px"><a class="btn btn-wa" data-cta="whatsapp" data-lugar="oferta" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20saber%20si%20mi%20local%20gana%20plata.%20%C2%BFCu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%3F">Quiero saber si mi local gana plata <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a><p class="riesgo">Primera consulta gratis por WhatsApp · 15 minutos · Sin extractos ni claves</p></div>
+  </div>
+</section>
 
-  <!-- GARANTÍA DOBLE -->
-  <section id="garantia" style="max-width:1200px;margin:0 auto;padding:88px clamp(20px,4vw,56px) 0">
-    <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;max-width:26ch;text-wrap:balance">Garantía doble: si no cumplimos, no lo pagás.</h2>
-    <p style="margin:0 0 40px;font-size:17px;line-height:1.6;color:#566072;max-width:58ch;text-wrap:pretty">Una garantía para arrancar y otra para quedarte.</p>
-    <div class="grid-garantia" style="display:grid;grid-template-columns:1fr 1fr;gap:16px">
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:32px;border-top:4px solid #F2B541">
-        <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">Para arrancar</div>
-        <h3 style="margin:0 0 10px;font-size:21px;font-weight:800;letter-spacing:-.01em">Bancos al centavo en 30 días.</h3>
-        <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:#566072;text-wrap:pretty">En 30 días tus bancos y billeteras virtuales quedan iguales al extracto, al centavo. Si no, el mes siguiente no lo pagás.</p>
-        <p style="margin:0;font-size:13.5px;line-height:1.5;color:#646D7E;text-wrap:pretty">Condición: que nos pases los extractos semana a semana desde el primer día. No hace falta que nos des tus claves.</p>
-      </div>
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:32px;border-top:4px solid #F2B541">
-        <div style="font-size:13px;font-weight:700;color:#946200;margin-bottom:8px">Para quedarte</div>
-        <h3 style="margin:0 0 10px;font-size:21px;font-weight:800;letter-spacing:-.01em">Tus números a tiempo, siempre.</h3>
-        <p style="margin:0 0 16px;font-size:16px;line-height:1.6;color:#566072;text-wrap:pretty">Cada semana, tu costo de mercadería. Y el día 10, el informe del mes en tu app. Si llega tarde por nosotros, ese mes no se cobra.</p>
-        <p style="margin:0;font-size:13.5px;line-height:1.5;color:#646D7E;text-wrap:pretty">Condición: los extractos semana a semana y el cierre de ventas de cada día cargado.</p>
-      </div>
+<!-- 7 · EMPLEADO VS PYMETRICS -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <h2>¿Y si contrato a alguien?</h2>
+    <div class="vs">
+      <div class="a"><b>Un empleado administrativo</b><ul><li>Sueldo, cargas, aguinaldo y vacaciones.</li><li>Si se enferma o renuncia, se frena todo.</li><li>Nadie revisa lo que carga.</li></ul></div>
+      <div class="b"><b>Pymetrics</b><ul><li>La mitad del sueldo de un camarero, con factura.</li><li>Un equipo: nunca se frena.</li><li>Lo que carga uno, lo revisa otro.</li></ul></div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 04 · TECNOLOGÍA -->
-  <section style="max-width:1200px;margin:0 auto;padding:88px clamp(20px,4vw,56px)">
-    <div class="grid-tech" style="display:grid;grid-template-columns:1.1fr 1fr;gap:56px;align-items:center">
-      <div>
-        <h2 style="margin:0 0 16px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance">Un sistema privado hecho para tu pyme.</h2>
-        <p style="margin:0 0 22px;font-size:16px;line-height:1.6;color:#566072;text-wrap:pretty">No usamos planillas de Excel genéricas. Toda la información de tu negocio vive ordenada, segura y accesible en una aplicación privada e interna. Regla de oro: un extracto que no coincide con el saldo del banco no entra.</p>
-        <p style="margin:0 0 26px;font-size:16px;line-height:1.6;color:#566072;text-wrap:pretty">Sin conexión con sistemas gubernamentales. Sin compartir datos con terceros. Tu información es solo tuya.</p>
-        <div style="display:flex;gap:8px;flex-wrap:wrap">
-          <span style="padding:6px 13px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:12.5px;font-weight:700;color:#111827">100% privado</span>
-          <span style="padding:6px 13px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:12.5px;font-weight:700;color:#111827">App propia</span>
-          <span style="padding:6px 13px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:12.5px;font-weight:700;color:#111827">Cierre del día en el celular</span>
-          <span style="padding:6px 13px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:12.5px;font-weight:700;color:#111827">Permisos por persona</span>
-          <span style="padding:6px 13px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:12.5px;font-weight:700;color:#111827">Varios locales y razones sociales</span>
-          <span style="padding:6px 13px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:12.5px;font-weight:700;color:#111827">Alertas automáticas</span>
-        </div>
-      </div>
-      <!-- captura real de la app (cliente de demostración) -->
-      <figure style="margin:0;display:flex;flex-direction:column;align-items:center">
-        <picture>
-          <source srcset="assets/app-reporte-movil.webp" type="image/webp">
-          <img src="assets/app-reporte-movil.jpg" width="585" height="1266" loading="lazy" decoding="async"
-            alt="Pantalla de la app de Pymetrics en un celular: el estado económico del mes con ventas, costo de mercadería, resultado operativo y margen neto."
-            style="display:block;width:min(300px,78vw);height:auto;border-radius:28px;border:8px solid #111827;box-shadow:0 24px 60px rgba(16,24,40,.25)">
-        </picture>
-        <figcaption style="margin-top:16px;font-size:13px;line-height:1.5;color:#646D7E;text-align:center;max-width:34ch;text-wrap:balance">La app real, con los números de un restaurante de ejemplo.</figcaption>
-      </figure>
-    </div>
-  </section>
+<!-- 8 · LO ÚNICO QUE HACÉS VOS + CUÁNDO VES RESULTADOS -->
+<section>
+  <div class="wrap">
+    <h2>Lo único que hacés vos</h2>
+    <ul class="vos">
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Una vez por semana nos mandás los extractos.</b> Nunca te pedimos claves.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>Cada noche cerrás la caja en el celular.</b> Con un botón.</span></li>
+      <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.6" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span><b>A las facturas les sacás una foto.</b> Todo lo demás lo hacemos nosotros.</span></li>
+    </ul>
+    <h2 style="margin-top:44px">Cuándo ves resultados</h2>
+    <ul class="linea">
+      <li><b>Semana 1</b>Revisión de tus últimos 3 meses y primer informe semanal.</li>
+      <li><b>Semanas 2 y 3</b>Cuánto tenés que vender para no perder y el costo real de tus productos más vendidos.</li>
+      <li><b>Día 30</b>Caja, banco y Mercado Pago iguales al centavo. Garantizado.</li>
+      <li><b>Día 10 de cada mes</b>Tu resultado: si ganaste, cuánto y por qué.</li>
+    </ul>
+  </div>
+</section>
 
-  <!-- CASOS REALES (sin nombres hasta tener permiso escrito de cada cliente) -->
-  <section id="casos" style="background:#111827;padding:88px 0">
-    <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
-      <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;color:#FFFFFF;max-width:24ch;text-wrap:balance">Lo que ya pasó con clientes reales.</h2>
-      <p style="margin:0 0 48px;font-size:16px;line-height:1.6;color:#B6BFCC;max-width:56ch;text-wrap:pretty">Cuatro casos de clientes activos. Van sin nombre: los números de cada negocio son suyos.</p>
-      <div class="grid-2" style="display:grid;grid-template-columns:repeat(2,1fr);gap:14px">
-        <div style="background:#1B2434;border-radius:14px;padding:28px">
-          <div style="font-size:14px;font-weight:700;color:#8B95A7;margin-bottom:14px">Un grupo de tres cafés</div>
-          <div style="font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1;letter-spacing:-.03em;color:#F2B541;font-variant-numeric:tabular-nums">Al centavo</div>
-          <p style="margin:10px 0 0;font-size:15px;line-height:1.55;color:#B6BFCC;text-wrap:pretty">En octubre, sus bancos y Mercado Pago quedaron iguales al extracto. En el camino encontramos y corregimos 20 pagos repetidos: estaban cargados a mano y además venían en el extracto.</p>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:28px">
-          <div style="font-size:14px;font-weight:700;color:#8B95A7;margin-bottom:14px">Un bar con 10 meses de Excel</div>
-          <div style="font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1;letter-spacing:-.03em;color:#F2B541;font-variant-numeric:tabular-nums">1 día</div>
-          <p style="margin:10px 0 0;font-size:15px;line-height:1.55;color:#B6BFCC;text-wrap:pretty">para pasar toda la planilla a la app, con los saldos finales iguales a los del Excel. No se perdió la historia.</p>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:28px">
-          <div style="font-size:14px;font-weight:700;color:#8B95A7;margin-bottom:14px">Un bar de zona norte</div>
-          <div style="font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1;letter-spacing:-.03em;color:#F2B541;font-variant-numeric:tabular-nums">4 agujeros</div>
-          <p style="margin:10px 0 0;font-size:15px;line-height:1.55;color:#B6BFCC;text-wrap:pretty">que encontró la revisión del cierre: sueldos sin cargar, transferencias propias tomadas como gasto, débitos contados dos veces y comisiones de tarjeta nunca registradas.</p>
-        </div>
-        <div style="background:#1B2434;border-radius:14px;padding:28px">
-          <div style="font-size:14px;font-weight:700;color:#8B95A7;margin-bottom:14px">Otro bar, con su planilla de costeo</div>
-          <div style="font-size:clamp(28px,3vw,38px);font-weight:800;line-height:1;letter-spacing:-.03em;color:#F2B541;font-variant-numeric:tabular-nums">83 productos</div>
-          <p style="margin:10px 0 0;font-size:15px;line-height:1.55;color:#B6BFCC;text-wrap:pretty">cambiaron de costo al corregir dos errores de fórmula que tenía su planilla. Un trago bajó 12,3%.</p>
-        </div>
-      </div>
-      <p style="margin:48px 0 0;padding-top:28px;border-top:1px solid rgba(255,255,255,.1);font-size:16px;line-height:1.6;color:#FFFFFF;max-width:70ch;text-wrap:pretty"><strong style="color:#F2B541">Alertas en todos los clientes:</strong> controles automáticos revisan los números y nos avisan antes de que sea un problema. Cheques sin debitar, extractos cargados dos veces, mercadería por encima del objetivo, días sin cierre de ventas.</p>
+<!-- 9 · PRUEBA -->
+<section style="padding-top:20px">
+  <div class="wrap">
+    <h2>Lo que ya pasó con clientes reales</h2>
+    <div class="casos">
+      <div class="caso"><b>Un grupo de tres cafés:</b> encontramos y corregimos 20 pagos repetidos. Sus bancos y Mercado Pago quedaron iguales al centavo.</div>
+      <div class="caso"><b>Un bar de zona norte:</b> 4 agujeros en el cierre, entre ellos sueldos sin cargar y débitos contados dos veces.</div>
+      <div class="caso"><b>Otro bar:</b> 83 productos cambiaron de costo al corregir su planilla. Un trago bajó 12,3%.</div>
+      <div class="caso"><b>Un bar con 10 meses de Excel:</b> en 1 día pasamos toda su planilla a la app, sin perder la historia.</div>
     </div>
-  </section>
+    <h3 style="margin-top:28px">Más de 28 negocios gastronómicos ya trabajaron con nosotros</h3>
+    <div class="clientes"><span>Cala Bar</span><span>Capiro</span><span>Casa Kaba</span><span>Nob3l Bar</span><span>Black Soul</span><span>Memphis Bowling</span><span>Alma y Fuego</span><span>Fusion Chef</span><span>Gökotta Café</span><span>G.O.A.T</span><span>Dakota Resto Bar</span><span>La Pancha y el Café</span><span>Confitería Vicente López</span><span>Michelangelo</span><span>Dante Bar Grill y Wine</span><span>Átiko</span><span>Che Perú</span><span>Amelia Café</span><span>Forest Dan</span><span>Austria Restaurant</span><span>Emily Daniels</span><span>Basta d’ Humo</span><span>Cofi Jaus</span><span>Kaizen</span><span>Glück Caballito</span><span>Aljibe Tango</span><span>Gala Tango</span><span>La Ventana Tango</span></div>
+  </div>
+</section>
 
-  <!-- DIAGNÓSTICO GRATIS — oferta de entrada -->
-  <section id="diagnostico" style="max-width:1200px;margin:0 auto;padding:88px clamp(20px,4vw,56px)">
-    <div class="grid-diag" style="display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start">
-      <div>
-        <div style="font-size:12px;letter-spacing:.15em;text-transform:uppercase;font-weight:700;color:#946200;margin-bottom:14px">Diagnóstico gratis</div>
-        <h2 style="margin:0 0 16px;font-weight:800;font-size:clamp(28px,3.4vw,42px);line-height:1.12;letter-spacing:-.02em;text-wrap:balance">Lo que no ves en tus números.</h2>
-        <p style="margin:0 0 14px;font-size:16px;line-height:1.6;color:#566072;text-wrap:pretty">Nos pasás un mes de extractos del banco y de Mercado Pago y, si la tenés, tu planilla de costeo. La revisamos con las mismas reglas que usa la app.</p>
-        <p style="margin:0 0 28px;font-size:16px;line-height:1.6;color:#566072;text-wrap:pretty">En una reunión de 30 minutos te mostramos lo que encontramos y cómo seguiría con Control Real.</p>
-        <a href="https://wa.me/5491137823285?text=Hola%20Len!%20Quiero%20el%20diagn%C3%B3stico%20gratis%20de%20Pymetrics" data-cta="whatsapp" data-lugar="diagnostico" class="btn-amber" style="display:inline-flex;align-items:center;gap:9px;height:54px;padding:0 28px;background:#F2B541;color:#111827;border-radius:12px;font-size:16px;font-weight:700">Pedir mi diagnóstico<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-        <p style="margin:16px 0 0;font-size:13.5px;line-height:1.5;color:#646D7E;text-wrap:pretty">Para cafeterías, bares, restós y grupos gastronómicos con al menos un local abierto y cuenta bancaria del negocio.</p>
-      </div>
-      <div style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:32px">
-        <div style="font-size:17px;font-weight:800;margin-bottom:18px">En 7 días recibís una lista con:</div>
-        <ul style="list-style:none;margin:0;padding:0;display:grid;gap:16px">
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Pagos repetidos.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Comisiones de tarjeta sin registrar.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Transferencias entre tus cuentas tomadas como gasto.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Recetas mal costeadas.</span></li>
-          <li style="display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#566072"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#946200" stroke-width="2.4" style="flex-shrink:0;margin-top:2px" aria-hidden="true"><path d="M5 12.5l4.5 4.5L19 7"/></svg><span>Tu punto de equilibrio estimado: cuánto tenés que vender por mes para no perder.</span></li>
-        </ul>
-      </div>
+<!-- 10 · GARANTÍAS -->
+<section>
+  <div class="wrap">
+    <h2>El riesgo es nuestro</h2>
+    <div class="garantias">
+      <div class="garantia"><b>30 días o te devolvemos la plata</b>Si en 30 días no estás contento con el servicio, te devolvemos lo que pagaste.</div>
+      <div class="garantia"><b>En tiempo y forma</b>Tus números al centavo y el informe antes del día 10. Si llega tarde por nosotros, ese mes no se cobra.</div>
+      <div class="garantia"><b>Sin permanencia</b>Te vas cuando quieras, sin condiciones, y te llevás toda la información de tu empresa.</div>
+      <div class="garantia"><b>Confidencialidad firmada</b>Antes de arrancar firmamos un acuerdo de confidencialidad para cuidar los datos de tu empresa.</div>
     </div>
-  </section>
+  </div>
+</section>
 
-  <!-- 05 · CLIENTES -->
-  <section id="clientes" style="background:#EDF0F4;padding:72px 0">
-    <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
-      <h2 style="margin:0 0 14px;font-weight:800;font-size:clamp(26px,3vw,38px);line-height:1.12;letter-spacing:-.02em;max-width:30ch;text-wrap:balance">Negocios con los que ya <em style="font-style:italic;color:#946200">trabajamos</em>.</h2>
-      <p style="margin:0 0 40px;font-size:16px;line-height:1.6;color:#566072;max-width:56ch;text-wrap:pretty">Más de 28 negocios gastronómicos donde trabajamos de cerca en su administración, sus compras, sus números y la implementación de sus sistemas. Estos son algunos.</p>
+<!-- 11 · QUIÉN ESTÁ DETRÁS -->
+<section class="dark">
+  <div class="wrap">
+    <div class="fundador">
+      <img src="/assets/lenrik-foto.jpeg" alt="Lenrik Guerrero, fundador de Pymetrics" width="768" height="1364" loading="lazy">
+      <p style="margin:0;font-size:15.5px;line-height:1.55"><b style="color:#FFFFFF">Soy Lenrik Guerrero.</b> Hace más de 10 años que trabajo en gastronomía. Vi a muchos dueños trabajar 12 horas por día sin saber si ganaban plata. Por eso creé Pymetrics. La primera consulta la hacés conmigo.</p>
     </div>
-    <div style="overflow:hidden;display:flex;flex-direction:column;gap:14px;margin-top:4px">
-      <div class="pm-marquee-row" style="display:flex;gap:12px;width:max-content;animation:pm-marquee 42s linear infinite">
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Cala Bar</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Capiro</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Casa Kaba</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Nob3l Bar</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Black Soul</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Memphis Bowling</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Alma y Fuego</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Fusion Chef</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Gökotta Café</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">G.O.A.T</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Dakota Resto Bar</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">La Pancha y el Café</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Confitería Vicente López</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Michelangelo</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Dante Bar Grill y Wine</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Cala Bar</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Capiro</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Casa Kaba</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Nob3l Bar</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Black Soul</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Memphis Bowling</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Alma y Fuego</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Fusion Chef</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Gökotta Café</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">G.O.A.T</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Dakota Resto Bar</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">La Pancha y el Café</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Confitería Vicente López</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Michelangelo</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Dante Bar Grill y Wine</span>
-      </div>
-      <div class="pm-marquee-row" style="display:flex;gap:12px;width:max-content;animation:pm-marquee-rev 48s linear infinite">
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Átiko</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Che Perú</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Amelia Café</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Forest Dan</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Austria Restaurant</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Emily Daniels</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Basta d’ Humo</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Cofi Jaus</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Kaizen</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Glück Caballito</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Aljibe Tango</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">Gala Tango</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap">La Ventana Tango</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Átiko</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Che Perú</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Amelia Café</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Forest Dan</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Austria Restaurant</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Emily Daniels</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Basta d’ Humo</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Cofi Jaus</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Kaizen</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Glück Caballito</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Aljibe Tango</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">Gala Tango</span>
-        <span style="flex:none;padding:9px 18px;border-radius:9999px;background:#FFFFFF;box-shadow:0 1px 2px rgba(16,24,40,.06);font-size:14px;font-weight:600;color:#566072;white-space:nowrap" aria-hidden="true">La Ventana Tango</span>
-      </div>
-    </div>
-  </section>
+    <p class="cita">Tu contador mira hacia atrás. Nosotros trabajamos tu presente y vemos tu futuro.</p>
+  </div>
+</section>
 
-  <!-- 06 · QUIÉN ESTÁ DETRÁS -->
-  <section id="nosotros" style="max-width:1200px;margin:0 auto;padding:88px clamp(20px,4vw,56px)">
-    <div class="grid-bio" style="display:grid;grid-template-columns:1fr 1.4fr;gap:56px;align-items:start">
-      <div>
-        <div style="position:relative;max-width:340px;margin-bottom:20px">
-          <div style="position:absolute;left:-10px;top:14px;bottom:-10px;right:14px;background:#111827;border-radius:18px"></div>
-          <img src="assets/lenrik-foto.jpeg" alt="Lenrik Guerrero, fundador de Pymetrics" width="340" height="408" style="position:relative;display:block;width:100%;aspect-ratio:4/4.8;object-fit:cover;object-position:center 28%;border-radius:16px;box-shadow:0 16px 40px rgba(16,24,40,.18)"/>
-          <span style="position:absolute;right:-8px;bottom:6px;width:44px;height:44px;border-radius:12px;background:#F2B541;display:flex;align-items:center;justify-content:center;box-shadow:0 8px 20px rgba(242,181,65,.45)"><svg width="24" height="24" viewBox="0 0 40 40" fill="none"><rect x="0" y="26" width="7" height="14" rx="1.5" fill="#111827" opacity=".4"></rect><rect x="10" y="20" width="7" height="20" rx="1.5" fill="#111827" opacity=".6"></rect><rect x="20" y="12" width="7" height="28" rx="1.5" fill="#111827" opacity=".8"></rect><rect x="30" y="4" width="7" height="36" rx="1.5" fill="#111827"></rect><line x1="2" y1="36" x2="36" y2="5" stroke="#FFFFFF" stroke-width="3" stroke-linecap="round"></line></svg></span>
-        </div>
-        <div style="font-size:22px;font-weight:800;letter-spacing:-.01em">Lenrik Guerrero</div>
-        <div style="font-size:14px;color:#646D7E;font-weight:600;margin-top:2px">Fundador · Pymetrics</div>
-        <div style="display:flex;gap:10px;margin-top:18px;flex-wrap:wrap">
-          <a href="https://ig.me/m/lenrikguerrero" data-cta="instagram" data-lugar="fundador" class="btn-outline" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;border:1px solid #D6DAE1;border-radius:10px;font-size:13.5px;font-weight:700;color:#111827">@lenrikguerrero</a>
-          <a href="https://wa.me/5491137823285?text=Hola%20Len!%20Quiero%20informaci%C3%B3n%20sobre%20Pymetrics" data-cta="whatsapp" data-lugar="fundador" class="btn-navy" style="display:inline-flex;align-items:center;height:40px;padding:0 16px;background:#111827;border-radius:10px;font-size:13.5px;font-weight:700;color:#FFFFFF">WhatsApp directo</a>
-        </div>
-      </div>
-      <div>
-        <h2 style="margin:0 0 18px;font-weight:800;font-size:clamp(24px,2.8vw,34px);line-height:1.18;letter-spacing:-.02em;text-wrap:balance">El problema de los dueños gastronómicos no es el negocio. Es la falta de claridad.</h2>
-        <p style="margin:0 0 14px;font-size:16px;line-height:1.65;color:#566072;text-wrap:pretty">Hace más de 10 años que trabajo en gastronomía, en más de 28 negocios. Vi de cerca cómo dueños trabajaban 12 horas al día sin saber si realmente estaban ganando dinero. Tenían clientes, tenían movimiento, pero los números nunca cerraban del todo.</p>
-        <p style="margin:0 0 26px;font-size:16px;line-height:1.65;color:#566072;text-wrap:pretty">No reemplazamos a tu contador: hacemos todo el trabajo administrativo que hoy hace (o no hace) alguien de tu equipo.</p>
-      </div>
-    </div>
-  </section>
+<!-- 12 · PREGUNTAS FRECUENTES -->
+<section>
+  <div class="wrap">
+    <h2>Preguntas frecuentes</h2>
+    <details><summary>¿Qué pasa en la primera consulta?</summary><p>Son 15 minutos por WhatsApp o por teléfono. Te hago cinco preguntas sobre tu local y te digo cuánto tenés que vender por día para no perder plata. Si no te sirve lo nuestro, te lo digo.</p></details>
+    <details><summary>¿Tengo que darles las claves del banco?</summary><p>Nunca. Solo los extractos. Y antes de arrancar firmamos un acuerdo de confidencialidad.</p></details>
+    <details><summary>¿Y mi contador?</summary><p>Sigue con lo suyo. Tu contador mira hacia atrás; nosotros trabajamos tu presente y vemos tu futuro. Muchos clientes tienen contador y también trabajan con nosotros.</p></details>
+    <details><summary>¿Necesito tener todo ordenado para empezar?</summary><p>No. Trabajamos con lo que tengas, como lo tengas. Ordenarlo es parte de la configuración inicial.</p></details>
+    <details><summary>¿Cuánto cuesta si tengo varios locales?</summary><p>La mitad del sueldo de un camarero por mes, por local. Con varios locales lo ajustamos.</p></details>
+    <details><summary>¿Hay permanencia?</summary><p>No. Te vas cuando quieras, sin condiciones, y te llevás toda la información de tu empresa.</p></details>
+    <details><summary>¿Trabajan online?</summary><p>Sí, 100% online. También presencial según disponibilidad en Buenos Aires.</p></details>
+  </div>
+</section>
 
-  <!-- 07 · FAQ -->
-  <section style="background:#EDF0F4;padding:88px 0">
-    <div style="max-width:860px;margin:0 auto;padding:0 clamp(20px,4vw,56px)">
-      <h2 style="margin:0 0 36px;font-weight:800;font-size:clamp(26px,3vw,38px);line-height:1.12;letter-spacing:-.02em">Lo que todos preguntan.</h2>
-      <div style="display:flex;flex-direction:column;gap:12px">
-        <details style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06)">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:16px;font-weight:700"><span>¿Qué diferencia hay con un contador?</span><svg class="pm-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A93A3" stroke-width="2.2" style="flex-shrink:0;transition:transform .2s cubic-bezier(.22,.61,.36,1)"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.6;color:#566072;text-wrap:pretty">El contador mira hacia atrás: registra lo que ya pasó y se lo declara al fisco. Nosotros miramos el presente y el futuro. No somos excluyentes: muchos clientes tienen contador y también trabajan con Pymetrics.</p>
-        </details>
-        <details style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06)">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:16px;font-weight:700"><span>¿Necesito tener mis datos ordenados para empezar?</span><svg class="pm-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A93A3" stroke-width="2.2" style="flex-shrink:0;transition:transform .2s cubic-bezier(.22,.61,.36,1)"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.6;color:#566072;text-wrap:pretty">No. Trabajamos con lo que tenés, en el formato que lo tenés. Parte del trabajo inicial es organizar, limpiar y estructurar tu información.</p>
-        </details>
-        <details style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06)">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:16px;font-weight:700"><span>¿Tengo que hacer algo yo?</span><svg class="pm-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A93A3" stroke-width="2.2" style="flex-shrink:0;transition:transform .2s cubic-bezier(.22,.61,.36,1)"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.6;color:#566072;text-wrap:pretty">Poco, pero sí. Semana a semana nos pasás los extractos del banco y de las billeteras virtuales: no hace falta que nos des tus claves. Tu local carga el cierre de ventas del día en el celular, con un solo botón. El resto lo hace el equipo: facturas, conciliación, revisión y cierre del mes.</p>
-        </details>
-        <details style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06)">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:16px;font-weight:700"><span>¿Para qué tipo de negocio es Pymetrics?</span><svg class="pm-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A93A3" stroke-width="2.2" style="flex-shrink:0;transition:transform .2s cubic-bezier(.22,.61,.36,1)"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.6;color:#566072;text-wrap:pretty">Para cafeterías, bares, restós y grupos gastronómicos, en Argentina, Venezuela y LATAM. Es donde tenemos más de 10 años de experiencia.</p>
-        </details>
-        <details style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06)">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:16px;font-weight:700"><span>¿Los datos de mi empresa están seguros?</span><svg class="pm-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A93A3" stroke-width="2.2" style="flex-shrink:0;transition:transform .2s cubic-bezier(.22,.61,.36,1)"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.6;color:#566072;text-wrap:pretty">Sí. Sistema privado desarrollado internamente, sin conexión con organismos gubernamentales ni terceros. Solo tu equipo y Pymetrics tienen acceso.</p>
-        </details>
-        <details style="background:#FFFFFF;border-radius:14px;box-shadow:0 1px 2px rgba(16,24,40,.06)">
-          <summary style="display:flex;align-items:center;justify-content:space-between;gap:16px;padding:20px 24px;font-size:16px;font-weight:700"><span>¿Trabajan online?</span><svg class="pm-chev" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#8A93A3" stroke-width="2.2" style="flex-shrink:0;transition:transform .2s cubic-bezier(.22,.61,.36,1)"><path d="M6 9l6 6 6-6"></path></svg></summary>
-          <p style="margin:0;padding:0 24px 20px;font-size:15px;line-height:1.6;color:#566072;text-wrap:pretty">Sí, 100% online en toda LATAM. También presencial según disponibilidad en Buenos Aires, Caracas y Estado Zulia.</p>
-        </details>
-      </div>
-    </div>
-  </section>
+<!-- 13 · CIERRE -->
+<section class="dark">
+  <div class="wrap">
+    <h2>Cada mes que cerrás a ciegas es un mes que ya no podés corregir.</h2>
+    <ul class="cierre-pasos">
+      <li><span>1</span><div><b>Me escribís por WhatsApp</b>O dejás tus datos abajo y te llamo yo.</div></li>
+      <li><span>2</span><div><b>Charlamos 15 minutos</b>Y te llevás cuánto tenés que vender por día para no perder plata.</div></li>
+      <li><span>3</span><div><b>Si te sirve, arrancamos</b>Si no, te lo digo. Sin compromiso.</div></li>
+    </ul>
+    <a class="btn btn-wa" data-cta="whatsapp" data-lugar="cierre" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20saber%20si%20mi%20local%20gana%20plata.%20%C2%BFCu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%3F">Quiero saber si mi local gana plata <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <p class="cupo">Tomo hasta 10 locales nuevos por mes. Los bonos de arranque valen hasta el 15 de enero.</p>
+  </div>
+</section>
 
-  <!-- CIERRE -->
-  <section style="background:#111827;padding:96px 0 0">
-    <div style="max-width:1200px;margin:0 auto;padding:0 clamp(20px,4vw,56px);text-align:center">
-      <h2 style="margin:0 auto 14px;font-weight:800;font-size:clamp(32px,4.2vw,54px);line-height:1.08;letter-spacing:-.025em;color:#FFFFFF;max-width:20ch;text-wrap:balance">Tu negocio merece algo más que una corazonada.</h2>
-      <p style="margin:0 auto 44px;font-size:17px;line-height:1.6;color:#8B95A7;max-width:46ch;text-wrap:pretty">Empezá por el diagnóstico gratis: un mes de extractos y, en 7 días, sabés lo que no estabas viendo.</p>
-      <div class="grid-pasos" style="display:grid;grid-template-columns:repeat(3,1fr);gap:28px;max-width:900px;margin:0 auto 44px">
-        <div style="text-align:left;display:flex;gap:14px;align-items:flex-start">
-          <span style="flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:#F2B541;color:#111827;font-size:15px;font-weight:800">1</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF">Nos pasás un mes de extractos</div><div style="margin-top:4px;font-size:14.5px;line-height:1.5;color:#B6BFCC">Banco y Mercado Pago, por WhatsApp. Si tenés planilla de costeo, también.</div></div>
-        </div>
-        <div style="text-align:left;display:flex;gap:14px;align-items:flex-start">
-          <span style="flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:#F2B541;color:#111827;font-size:15px;font-weight:800">2</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF">En 7 días, lo que encontramos</div><div style="margin-top:4px;font-size:14.5px;line-height:1.5;color:#B6BFCC">Una reunión de 30 minutos con la lista y tu punto de equilibrio estimado. Sin compromiso.</div></div>
-        </div>
-        <div style="text-align:left;display:flex;gap:14px;align-items:flex-start">
-          <span style="flex-shrink:0;display:inline-flex;align-items:center;justify-content:center;width:32px;height:32px;border-radius:10px;background:#F2B541;color:#111827;font-size:15px;font-weight:800">3</span>
-          <div><div style="font-size:16px;font-weight:700;color:#FFFFFF">Arrancamos Control Real</div><div style="margin-top:4px;font-size:14.5px;line-height:1.5;color:#B6BFCC">Con la garantía doble: bancos al centavo en 30 días, tu mercadería cada semana y el informe el día 10.</div></div>
-        </div>
-      </div>
-      <a href="https://wa.me/5491137823285?text=Hola%20Len!%20Quiero%20el%20diagn%C3%B3stico%20gratis%20de%20Pymetrics" data-cta="whatsapp" data-lugar="cierre" class="btn-amber" style="display:inline-flex;align-items:center;gap:9px;height:54px;padding:0 32px;background:#F2B541;color:#111827;border-radius:12px;font-size:16px;font-weight:700">Quiero el diagnóstico gratis<svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-    </div>
-    <div style="max-width:1200px;margin:72px auto 0;padding:24px clamp(20px,4vw,56px);border-top:1px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;font-size:13px;color:#8B95A7;flex-wrap:wrap;gap:10px">
-      <span>Pymetrics Control Real · Administración para cafeterías, bares, restós y grupos gastronómicos</span>
-      <span>Argentina · Venezuela · LATAM</span>
-    </div>
-  </section>
+<!-- 14 · FORMULARIO OPCIONAL -->
+<section id="te-llamo">
+  <div class="wrap">
+    <h2>¿Preferís que te llame?</h2>
+    <p style="margin:0;font-size:16px;line-height:1.55;color:#566072">Es opcional: si ya me escribiste por WhatsApp, no hace falta. Dejame tres datos y te llamo en el día hábil.</p>
+    <form id="form-lead" novalidate>
+      <label>Tu nombre<input name="nombre" autocomplete="given-name" required minlength="2" maxlength="80"></label>
+      <label>Nombre del local<input name="local" autocomplete="organization" required minlength="2" maxlength="120"></label>
+      <label>Tu WhatsApp<input name="whatsapp" type="tel" inputmode="tel" autocomplete="tel" required placeholder="11 2345-6789" maxlength="20"></label>
+      <label>¿Cuántos locales tenés? <span style="font-weight:400;color:#646D7E">(opcional)</span>
+        <select name="cantidad_locales"><option value="">Elegí una opción</option><option value="1">1</option><option value="2-3">2 o 3</option><option value="4+">4 o más</option></select></label>
+      <input class="hp" name="empresa_web" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn btn-form" type="submit">Quiero que me llamen</button>
+      <p class="nota" id="form-error" role="alert" style="display:none;color:#B42318"></p>
+      <p class="nota">Usamos tus datos solo para llamarte por el diagnóstico. No los compartimos.</p>
+    </form>
+    <div class="ok" id="form-ok" role="status"><b>Listo, recibí tus datos.</b> Te llamo en el día hábil. Si querés adelantarte, <a data-cta="whatsapp" data-lugar="form-ok" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20te%20dej%C3%A9%20mis%20datos%20en%20la%20web" style="font-weight:700;text-decoration:underline">escribime por WhatsApp</a>.</div>
+  </div>
+</section>
 
-</div>
+<footer>
+  <div class="wrap">Pymetrics Control Real · Administración para cafeterías, bares, restós y grupos gastronómicos<br>Argentina · Venezuela · LATAM · <a href="https://instagram.com/lenrikguerrero" data-cta="instagram" data-lugar="footer" style="text-decoration:underline">@lenrikguerrero</a></div>
+</footer>
+
+<div class="barra"><a class="btn btn-wa" data-cta="whatsapp" data-lugar="barra" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20saber%20si%20mi%20local%20gana%20plata.%20%C2%BFCu%C3%A1nto%20tengo%20que%20vender%20para%20no%20perder%3F">Quiero saber si mi local gana plata</a></div>
+
 <script>
-// Cuenta los clicks en WhatsApp / Instagram con su ubicación (Vercel Web Analytics).
+var params=new URLSearchParams(location.search);
+var origen=params.get('utm_content')||params.get('utm_source')||'directo';
+
+// WhatsApp: cuenta el toque en Vercel y en el píxel (Contact + Lead).
 document.addEventListener('click',function(e){
   var a=e.target.closest&&e.target.closest('a[data-cta]');
   if(!a)return;
-  var p=new URLSearchParams(location.search);
-  window.va('event',{name:'contacto',data:{canal:a.dataset.cta,lugar:a.dataset.lugar,origen:p.get('utm_source')||'directo'}});
-  // Píxel de Meta: un toque a WhatsApp es un contacto (y en los botones de diagnóstico, un Lead).
+  window.va('event',{name:'contacto',data:{canal:a.dataset.cta,lugar:a.dataset.lugar,origen:origen}});
   if(window.fbq&&a.dataset.cta==='whatsapp'){
     fbq('track','Contact',{content_name:a.dataset.lugar});
-    if(a.dataset.lugar!=='fundador')fbq('track','Lead',{content_name:'diagnostico_'+a.dataset.lugar});
+    fbq('track','Lead',{content_name:'diagnostico_'+a.dataset.lugar});
   }
+});
+
+// Formulario opcional: guarda el registro en la base para remarketing.
+var SUPABASE_URL='https://thrbwabcnhunskgzulue.supabase.co';
+var SUPABASE_KEY='sb_publishable_dBxHkQn4YbNxinGXsQPqJQ_U2VN_c9d';
+var form=document.getElementById('form-lead');
+form.addEventListener('submit',function(e){
+  e.preventDefault();
+  var err=document.getElementById('form-error');
+  err.style.display='none';
+  var d=new FormData(form);
+  if(d.get('empresa_web'))return; // trampa para bots
+  var nombre=(d.get('nombre')||'').trim(),local=(d.get('local')||'').trim(),wa=(d.get('whatsapp')||'').trim();
+  if(nombre.length<2||local.length<2||wa.replace(/\D/g,'').length<8){
+    err.textContent='Completá tu nombre, el nombre del local y un WhatsApp válido.';err.style.display='block';return;
+  }
+  var btn=form.querySelector('button');btn.disabled=true;btn.textContent='Enviando…';
+  fetch(SUPABASE_URL+'/rest/v1/rpc/registrar_lead_landing',{
+    method:'POST',
+    headers:{'Content-Type':'application/json','apikey':SUPABASE_KEY,'Authorization':'Bearer '+SUPABASE_KEY},
+    body:JSON.stringify({p_nombre:nombre,p_local:local,p_whatsapp:wa,p_cantidad_locales:d.get('cantidad_locales')||null,p_origen:origen,p_pagina:location.pathname})
+  }).then(function(r){
+    if(!r.ok)throw new Error('http '+r.status);
+    form.style.display='none';document.getElementById('form-ok').style.display='block';
+    window.va('event',{name:'registro',data:{origen:origen}});
+    if(window.fbq)fbq('track','CompleteRegistration',{content_name:'home_formulario'});
+  }).catch(function(){
+    btn.disabled=false;btn.textContent='Quiero que me llamen';
+    err.innerHTML='No se pudo enviar. Probá de nuevo o <a data-cta="whatsapp" data-lugar="form-error" href="https://wa.me/5491137823285?text=Hola%20Len%2C%20quiero%20que%20me%20llames" style="font-weight:700;text-decoration:underline">escribime por WhatsApp</a>.';
+    err.style.display='block';
+  });
 });
 </script>
 </body>

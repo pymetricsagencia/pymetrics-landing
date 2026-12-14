@@ -1,0 +1,6 @@
+{
+  "redirects": [
+    { "source": "/diagnostico", "destination": "/", "permanent": false },
+    { "source": "/diagnostico/", "destination": "/", "permanent": false }
+  ]
+}
