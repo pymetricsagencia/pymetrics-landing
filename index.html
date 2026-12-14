@@ -57,7 +57,7 @@ section{padding:56px 0}
 .veredicto{margin:20px 0 0;padding:16px 18px;border-left:4px solid #F2B541;border-radius:10px;background:rgba(255,255,255,.06);font-size:16.5px;line-height:1.55;color:#FFFFFF}
 .balde{display:grid;gap:16px;align-items:center;grid-template-columns:96px 1fr;margin:6px 0 22px}
 .agujeros{display:grid;gap:10px;grid-template-columns:1fr 1fr}
-.agujeros div{background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:14px 14px;font-size:14.5px;line-height:1.45;color:#566072}
+.agujeros div{background:#FFFFFF;border-radius:12px;box-shadow:0 1px 2px rgba(16,24,40,.06);padding:12px 12px;font-size:13.5px;line-height:1.45;color:#566072}
 .agujeros b{display:block;color:#111827;font-size:15px;margin-bottom:2px}
 .porque{list-style:none;margin:16px 0 0;padding:0;display:grid;gap:10px}
 .porque li{display:flex;gap:12px;align-items:flex-start;font-size:16px;line-height:1.5;color:#4B5565}
@@ -125,7 +125,9 @@ input:focus,select:focus{outline:2px solid #F2B541;border-color:#F2B541}
 footer{padding:28px 0 120px;font-size:13px;color:#8B95A7;text-align:center;line-height:1.6}
 .barra{position:fixed;left:0;right:0;bottom:0;padding:12px 16px calc(12px + env(safe-area-inset-bottom));background:rgba(247,248,250,.96);border-top:1px solid #E4E7EC;z-index:10}
 .barra .btn{max-width:680px;margin:0 auto}
-@media (max-width:420px){.agujeros,.garantias,.vs{grid-template-columns:1fr}}
+@media (max-width:420px){.garantias,.vs{grid-template-columns:1fr}}
+@media (max-width:330px){.agujeros{grid-template-columns:1fr}}
+.porque svg,.vos svg{flex-shrink:0;margin-top:3px}
 @media (min-width:760px){.barra{display:none}footer{padding-bottom:40px}}
 </style>
 
